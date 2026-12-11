@@ -6,7 +6,7 @@ lastmod: 2026-12-11
 author: "Arvind Sharma"
 categories: ["watches"]
 tags: ["first watch", "india", "watch budget", "authorised dealer", "warranty", "buying guide"]
-cover: "/images/blog/first-luxury-watch-in-india-budget-guide.jpg"
+cover: "/images/blog/first-luxury-watch-guide.jpg"
 cover_alt: "Editorial illustration for a guide to buying a first quality watch in India"
 affiliate: false
 faqs:
