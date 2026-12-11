@@ -1,0 +1,93 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    {{ partial "breadcrumbs.html" . }}
+    <p class="eyebrow"><span class="eyebrow__rule"></span>Contact</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-hero__lede">{{ .Description | default "Ask a question before you buy. We reply within two to three working days." }}</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container contact-layout">
+    <div class="contact-main">
+      <div class="prose contact-intro">
+        {{ .Content }}
+      </div>
+
+      <form class="contact-form" action="{{ site.Params.contact_form_action }}" method="POST" target="contact-hidden-iframe" data-contact-form>
+        <input type="hidden" name="{{ site.Params.contact_entries.source }}" value="{{ .Permalink }}" data-contact-source>
+        <input type="hidden" name="fvv" value="1">
+        <input type="hidden" name="pageHistory" value="0">
+
+        <div class="form-field">
+          <label for="contact-name">Your name</label>
+          <input id="contact-name" name="{{ site.Params.contact_entries.name }}" type="text" required minlength="2" maxlength="60" autocomplete="name" placeholder="Name">
+        </div>
+
+        <div class="form-field">
+          <label for="contact-email">Email</label>
+          <input id="contact-email" name="{{ site.Params.contact_entries.email }}" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+          <small>Used only to reply. It is not added to a mailing list.</small>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-phone">Phone / WhatsApp</label>
+          <input id="contact-phone" name="{{ site.Params.contact_entries.phone }}" type="tel" maxlength="20" inputmode="tel" autocomplete="tel" pattern="\+?[0-9][0-9 ()-]{4,20}" placeholder="+91 98765 43210">
+          <small>Optional. Used only if email fails. It is never published.</small>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-message">What are you deciding?</label>
+          <textarea id="contact-message" name="{{ site.Params.contact_entries.message }}" rows="7" required minlength="10" maxlength="2000" placeholder="Tell us the item, your budget and what matters most."></textarea>
+          <small>Please do not include links, payment details or identity documents.</small>
+        </div>
+
+        <div class="checkbox-field">
+          <input id="contact-consent" name="{{ site.Params.contact_entries.consent }}" type="checkbox" value="{{ site.Params.contact_consent }}" required>
+          <label for="contact-consent">{{ site.Params.contact_consent }}</label>
+        </div>
+
+        <div class="hp-field" aria-hidden="true">
+          <label for="contact-website">Leave this field empty</label>
+          <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="contact-form__actions">
+          <button class="btn btn--primary" type="submit" data-contact-submit>Send message {{ partial "icon.html" "arrow-right" }}</button>
+          <p class="contact-form__privacy">Your details are sent to Google Forms. Read our <a href="{{ "/privacy-policy/" | relURL }}">privacy policy</a>.</p>
+        </div>
+
+        <p class="form-status" data-contact-status role="status" aria-live="polite" hidden></p>
+      </form>
+      <iframe name="contact-hidden-iframe" id="contact-hidden-iframe" title="Form submission frame" hidden></iframe>
+
+      <noscript>
+        <p class="form-status form-status--error">JavaScript is disabled, so this page cannot confirm that your message was sent. Please <a href="{{ site.Params.contact_form }}" target="_blank" rel="noopener noreferrer">open the Google Form in a new tab</a> instead.</p>
+      </noscript>
+
+      <p class="contact-direct">Prefer the original form? <a href="{{ site.Params.contact_form }}" target="_blank" rel="noopener noreferrer">Open it in a new tab {{ partial "icon.html" "arrow-up-right" }}</a></p>
+    </div>
+
+    <aside class="contact-aside">
+      <div class="sidebar-card">
+        <p class="eyebrow">What to include</p>
+        <ul class="check-list">
+          <li>{{ partial "icon.html" "check" }} The item or category you are considering</li>
+          <li>{{ partial "icon.html" "check" }} Your budget and currency</li>
+          <li>{{ partial "icon.html" "check" }} Whether you prefer new, pre-owned or either</li>
+          <li>{{ partial "icon.html" "check" }} The one thing that matters most</li>
+        </ul>
+      </div>
+      <div class="sidebar-card sidebar-card--quiet">
+        <p class="eyebrow">{{ partial "icon.html" "clock" }} Response time</p>
+        <p>We usually reply within <strong>{{ site.Params.response_time }}</strong>. We do not provide valuations, authentication services or legal advice.</p>
+      </div>
+      <div class="sidebar-card sidebar-card--quiet">
+        <p class="eyebrow">{{ partial "icon.html" "shield" }} A note on privacy</p>
+        <p>Do not send payment details, passwords, identity documents or links to replica sellers. We do not buy, sell or authenticate goods.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+{{ end }}

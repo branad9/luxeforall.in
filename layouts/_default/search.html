@@ -1,0 +1,43 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    {{ partial "breadcrumbs.html" . }}
+    <p class="eyebrow"><span class="eyebrow__rule"></span>Search</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-hero__lede">{{ .Description | default "Search every guide by title, topic or keyword." }}</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container search-page">
+    <form class="search-form" role="search" data-search-form>
+      <label for="search-input">Search the journal</label>
+      <div class="search-form__row">
+        <input id="search-input" type="search" name="q" placeholder="Try “watch”, “vermeil”, “resale”…" autocomplete="off" spellcheck="false" data-search-input>
+        <button class="btn btn--primary" type="submit">Search</button>
+      </div>
+      <p class="search-form__hint">Searches titles, descriptions, categories and article text. No data leaves your browser.</p>
+    </form>
+
+    <p class="search-status" data-search-status role="status" aria-live="polite"></p>
+    <div class="search-results" data-search-results></div>
+
+    <noscript>
+      <div class="empty-state">
+        <h2>Search needs JavaScript</h2>
+        <p>You can still <a href="{{ "/blog/" | relURL }}">browse the full journal</a> or <a href="{{ "/categories/" | relURL }}">browse by category</a>.</p>
+      </div>
+    </noscript>
+
+    <div class="search-fallback">
+      <p class="eyebrow">Prefer to browse?</p>
+      <div class="filter-bar">
+        <a class="pill" href="{{ "/blog/" | relURL }}">All guides</a>
+        {{ range site.Taxonomies.categories.ByCount }}
+          <a class="pill" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span class="pill__count">{{ .Count }}</span></a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

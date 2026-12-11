@@ -1,0 +1,19 @@
+<div class="tour" id="site-tour" data-tour-root hidden>
+  <div class="tour__backdrop" data-tour-close></div>
+  <div class="tour__spotlight" data-tour-spotlight aria-hidden="true"></div>
+  <div class="tour__card" role="dialog" aria-modal="true" aria-labelledby="tour-title" aria-describedby="tour-body" tabindex="-1">
+    <div class="tour__top">
+      <p class="eyebrow">Site tour <span class="tour__progress" data-tour-progress>1 / 7</span></p>
+      <button class="icon-btn tour__close" type="button" data-tour-close aria-label="End tour">{{ partial "icon.html" "close" }}</button>
+    </div>
+    <div class="tour__content" aria-live="polite">
+      <h2 id="tour-title" data-tour-title>Welcome to LuxeForAll</h2>
+      <p id="tour-body" data-tour-body></p>
+    </div>
+    <div class="tour__actions">
+      <button class="btn btn--ghost" type="button" data-tour-prev>Back</button>
+      <button class="btn btn--primary" type="button" data-tour-next>Next {{ partial "icon.html" "arrow-right" }}</button>
+    </div>
+    <p class="tour__hint">Use the arrow keys to move, Esc to close.</p>
+  </div>
+</div>

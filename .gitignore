@@ -1,0 +1,17 @@
+# Hugo output and local tooling
+public/
+resources/
+.hugo_build.lock
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Local environment files — never commit secrets
+.env
+.env.*
+!.env.example

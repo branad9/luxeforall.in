@@ -1,0 +1,7 @@
+# LuxeForAll - independent luxury guides
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /admin/
+
+Sitemap: {{ "sitemap.xml" | absURL }}

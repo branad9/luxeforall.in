@@ -1,0 +1,36 @@
+{{- $current := . -}}
+{{- $posts := where site.RegularPages "Section" "blog" -}}
+{{- $cats := .Params.categories | default slice -}}
+{{- $related := slice -}}
+{{- range $posts -}}
+  {{- if and (ne .Permalink $current.Permalink) $cats -}}
+    {{- $candidateCats := .Params.categories | default slice -}}
+    {{- if intersect $candidateCats $cats -}}
+      {{- $related = $related | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if lt (len $related) 3 -}}
+  {{- $seen := slice $current.Permalink -}}
+  {{- range $related -}}{{- $seen = $seen | append .Permalink -}}{{- end -}}
+  {{- range $posts -}}
+    {{- if and (lt (len $related) 3) (not (in $seen .Permalink)) -}}
+      {{- $related = $related | append . -}}
+      {{- $seen = $seen | append .Permalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $related = first 3 $related -}}
+{{- with $related -}}
+<section class="related" aria-labelledby="related-title">
+  <div class="section-head">
+    <p class="eyebrow">Keep reading</p>
+    <h2 id="related-title">More from the journal</h2>
+  </div>
+  <div class="post-grid post-grid--three">
+    {{ range . }}
+      {{ partial "post-card.html" (dict "page" . "featured" false) }}
+    {{ end }}
+  </div>
+</section>
+{{- end -}}

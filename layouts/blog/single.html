@@ -1,0 +1,78 @@
+{{ define "main" }}
+{{- $author := .Params.author | default site.Params.author -}}
+<article class="post">
+  <header class="post-hero">
+    <div class="container post-hero__inner">
+      {{ partial "breadcrumbs.html" . }}
+      <div class="post-hero__meta">
+        {{ with .Params.categories }}
+          {{ $cat := index . 0 }}
+          <a class="pill" href="{{ printf "categories/%s/" ($cat | urlize) | relURL }}">{{ $cat | humanize }}</a>
+        {{ end }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        <span>{{ .ReadingTime }} min read</span>
+      </div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="post-hero__lede">{{ . }}</p>{{ end }}
+      <div class="post-hero__byline">
+        <span>By {{ $author }}</span>
+        <span aria-hidden="true">·</span>
+        <span>{{ if .Lastmod.After .Date }}Updated {{ .Lastmod.Format "January 2, 2006" }}{{ else }}Published {{ .Date.Format "January 2, 2006" }}{{ end }}</span>
+      </div>
+    </div>
+  </header>
+
+  {{ with .Params.cover }}
+  <figure class="post-cover container">
+    <img src="{{ . | relURL }}" alt="{{ $.Params.cover_alt | default $.Title }}" width="1200" height="630" fetchpriority="high" decoding="async">
+  </figure>
+  {{ end }}
+
+  <div class="container post-layout">
+    <div class="post-main">
+      {{ partial "disclosure.html" . }}
+      <div class="prose">
+        {{ .Content }}
+      </div>
+
+      {{ partial "faq.html" . }}
+      {{ partial "author-box.html" . }}
+      {{ partial "share.html" . }}
+
+      {{ if or .PrevInSection .NextInSection }}
+      <nav class="post-nav" aria-label="More guides">
+        {{ with .PrevInSection }}
+        <a class="post-nav__item" href="{{ .RelPermalink }}">
+          <span class="post-nav__label">Previous guide</span>
+          <span class="post-nav__title">{{ .Title }}</span>
+        </a>
+        {{ end }}
+        {{ with .NextInSection }}
+        <a class="post-nav__item post-nav__item--next" href="{{ .RelPermalink }}">
+          <span class="post-nav__label">Next guide</span>
+          <span class="post-nav__title">{{ .Title }}</span>
+        </a>
+        {{ end }}
+      </nav>
+      {{ end }}
+    </div>
+
+    <aside class="post-sidebar">
+      {{ partial "toc.html" . }}
+      <div class="sidebar-card">
+        <p class="eyebrow">New to the site?</p>
+        <h2>Start with the essentials</h2>
+        <p>Learn how we choose products, how affiliate links work and what we will never recommend.</p>
+        <a class="text-link" href="{{ "/start-here/" | relURL }}">Read the start-here guide {{ partial "icon.html" "arrow-right" }}</a>
+      </div>
+      <div class="sidebar-card sidebar-card--quiet">
+        <p class="eyebrow">A question?</p>
+        <p>If you are deciding between two pieces, send us the details and we will point you in the right direction.</p>
+        <a class="text-link" href="{{ "/contact/" | relURL }}">Contact the editor {{ partial "icon.html" "arrow-right" }}</a>
+      </div>
+    </aside>
+  </div>
+
+  {{ partial "related.html" . }}
+</article>
+{{ end }}

@@ -1,0 +1,53 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    {{ partial "breadcrumbs.html" . }}
+    <p class="eyebrow"><span class="eyebrow__rule"></span>The journal</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-hero__lede">{{ .Description | default "Independent buying guides for authentic luxury — written for people who want to choose well, not just spend more." }}</p>
+    <div class="page-hero__actions">
+      <a class="btn btn--ghost" href="{{ "/start-here/" | relURL }}">New here? Start here {{ partial "icon.html" "arrow-right" }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="filter-bar" aria-label="Filter by category">
+      <span class="filter-bar__label">Filter</span>
+      <a class="pill is-active" href="{{ "/blog/" | relURL }}" aria-current="page">All</a>
+      {{ range site.Taxonomies.categories.ByCount }}
+        <a class="pill" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span class="pill__count">{{ .Count }}</span></a>
+      {{ end }}
+    </div>
+
+    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+    {{ if $paginator.Pages }}
+      <div class="post-grid post-grid--two" data-tour="journal-list">
+        {{ range $paginator.Pages }}
+          {{ partial "post-card.html" (dict "page" . "featured" false) }}
+        {{ end }}
+      </div>
+      {{ partial "pagination.html" $paginator }}
+    {{ else }}
+      <div class="empty-state">
+        <h2>No guides yet</h2>
+        <p>The journal is being prepared. In the meantime, start with our <a href="{{ "/start-here/" | relURL }}">reading guide</a>.</p>
+      </div>
+    {{ end }}
+  </div>
+</section>
+
+<section class="cta-band cta-band--soft">
+  <div class="container cta-band__inner">
+    <div>
+      <p class="eyebrow">A topic you want covered?</p>
+      <h2>Tell us what you are deciding.</h2>
+      <p>We prioritise guides that answer real buying questions. Send yours through the contact form.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--primary" href="{{ "/contact/" | relURL }}">Suggest a guide {{ partial "icon.html" "arrow-right" }}</a>
+    </div>
+  </div>
+</section>
+{{ end }}

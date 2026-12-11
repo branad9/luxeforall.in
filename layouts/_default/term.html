@@ -1,0 +1,38 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    {{ partial "breadcrumbs.html" . }}
+    <p class="eyebrow"><span class="eyebrow__rule"></span>Category</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="page-hero__lede">{{ . }}</p>{{ end }}
+    {{ with .Content }}<div class="page-hero__content prose">{{ . }}</div>{{ end }}
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="filter-bar" aria-label="All categories">
+      <span class="filter-bar__label">Browse</span>
+      <a class="pill" href="{{ "/blog/" | relURL }}">All</a>
+      {{ range site.Taxonomies.categories.ByCount }}
+        <a class="pill{{ if eq .Page.RelPermalink $.RelPermalink }} is-active{{ end }}" href="{{ .Page.RelPermalink }}"{{ if eq .Page.RelPermalink $.RelPermalink }} aria-current="page"{{ end }}>{{ .Page.Title }} <span class="pill__count">{{ .Count }}</span></a>
+      {{ end }}
+    </div>
+
+    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+    {{ if $paginator.Pages }}
+      <div class="post-grid post-grid--two">
+        {{ range $paginator.Pages }}
+          {{ partial "post-card.html" (dict "page" . "featured" false) }}
+        {{ end }}
+      </div>
+      {{ partial "pagination.html" $paginator }}
+    {{ else }}
+      <div class="empty-state">
+        <h2>No guides in this category yet</h2>
+        <p>Try the <a href="{{ "/blog/" | relURL }}">full journal</a> or <a href="{{ "/contact/" | relURL }}">suggest a topic</a>.</p>
+      </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

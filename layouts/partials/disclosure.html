@@ -1,0 +1,6 @@
+{{- if .Params.affiliate -}}
+<aside class="disclosure" aria-label="Affiliate disclosure">
+  {{ partial "icon.html" "shield" }}
+  <p><strong>Affiliate disclosure.</strong> Some links in this guide are marked “Affiliate”. If you buy through one, we may earn a commission at no extra cost to you. This never changes the price you pay or the advice in this guide. <a href="{{ "/affiliate-disclosure/" | relURL }}">How we make money</a>.</p>
+</aside>
+{{- end -}}

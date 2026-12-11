@@ -1,0 +1,23 @@
+{{- if not .IsHome -}}
+{{- $items := slice (dict "label" "Home" "url" site.Home.RelPermalink) -}}
+{{- range .Ancestors.Reverse -}}
+  {{- if and (ne . site.Home) (ne . $.Page) -}}
+    {{- $items = $items | append (dict "label" .Title "url" .RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- $items = $items | append (dict "label" .Title "url" .RelPermalink) -}}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    {{ range $index, $item := $items }}
+      <li>
+        {{ if eq (add $index 1) (len $items) }}
+          <span aria-current="page">{{ $item.label }}</span>
+        {{ else }}
+          <a href="{{ $item.url }}">{{ $item.label }}</a>
+          <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ol>
+</nav>
+{{- end -}}

@@ -1,0 +1,31 @@
+{{ define "main" }}
+<section class="page-hero page-hero--404">
+  <div class="container">
+    <p class="eyebrow"><span class="eyebrow__rule"></span>404</p>
+    <h1>This page has moved on.</h1>
+    <p class="page-hero__lede">The link may be old, the page may have moved, or the address may have a typo. Either way, the journal is still here.</p>
+    <div class="page-hero__actions">
+      <a class="btn btn--primary" href="{{ "/" | relURL }}">Return home {{ partial "icon.html" "arrow-right" }}</a>
+      <a class="btn btn--ghost" href="{{ "/blog/" | relURL }}">Read the journal</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Try one of these</p>
+      <h2>Popular starting points</h2>
+    </div>
+    <div class="category-grid">
+      {{ range site.Taxonomies.categories.ByCount }}
+        <a class="category-card" href="{{ .Page.RelPermalink }}">
+          <span class="category-card__count">{{ .Count }} {{ if eq .Count 1 }}guide{{ else }}guides{{ end }}</span>
+          <h3>{{ .Page.Title }}</h3>
+          <span class="text-link">Explore {{ .Page.Title | lower }} {{ partial "icon.html" "arrow-right" }}</span>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

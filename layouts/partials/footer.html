@@ -1,0 +1,74 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="{{ "/" | relURL }}">
+          {{ partial "logo.html" . }}
+          <span class="brand__text">
+            <span class="brand__name">{{ site.Params.brand }}</span>
+            <span class="brand__tag" aria-hidden="true">{{ site.Params.tagline }}</span>
+          </span>
+        </a>
+        <p>{{ site.Params.description }}</p>
+        <p class="footer__promise">{{ partial "icon.html" "shield" }} <span>Authenticity first. No replica or counterfeit promotion.</span></p>
+        {{ if or site.Params.social.instagram site.Params.social.pinterest site.Params.social.x site.Params.social.youtube }}
+        <div class="footer__social" role="group" aria-label="Social links">
+          {{ range $network, $url := site.Params.social }}
+            {{ with $url }}
+              <a class="icon-btn" href="{{ . }}" rel="noopener noreferrer" target="_blank" aria-label="{{ $network | title }}">
+                {{ partial "icon.html" $network }}
+              </a>
+            {{ end }}
+          {{ end }}
+        </div>
+        {{ end }}
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Explore</h2>
+        <ul class="footer__links">
+          <li><a href="{{ "/blog/" | relURL }}">The Journal</a></li>
+          <li><a href="{{ "/start-here/" | relURL }}">Start here</a></li>
+          <li><a href="{{ "/categories/" | relURL }}">Categories</a></li>
+          <li><a href="{{ "/search/" | relURL }}">Search</a></li>
+          <li><a href="{{ "/tour/" | relURL }}">Site tour</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Company</h2>
+        <ul class="footer__links">
+          <li><a href="{{ "/about/" | relURL }}">About</a></li>
+          <li><a href="{{ "/contact/" | relURL }}" data-tour="contact">Contact</a></li>
+          <li><a href="{{ "/editorial-policy/" | relURL }}">Editorial policy</a></li>
+          <li><a href="{{ "/faq/" | relURL }}">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Legal</h2>
+        <ul class="footer__links">
+          <li><a href="{{ "/privacy-policy/" | relURL }}">Privacy policy</a></li>
+          <li><a href="{{ "/cookie-policy/" | relURL }}">Cookie policy</a></li>
+          <li><a href="{{ "/terms-of-use/" | relURL }}">Terms of use</a></li>
+          <li><a href="{{ "/affiliate-disclosure/" | relURL }}" data-tour="affiliate">Affiliate disclosure</a></li>
+          <li><a href="{{ "/security/" | relURL }}">Security</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__affiliate">
+      <p><strong>Reader-supported.</strong> {{ site.Params.affiliate.disclosure }}</p>
+      <p class="footer__fineprint">LuxeForAll is independent and is not affiliated with, endorsed by or sponsored by any brand mentioned on this site. All trademarks belong to their respective owners. We do not sell, review or link to counterfeit or replica goods.</p>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; {{ now.Year }} {{ site.Params.brand }}. All rights reserved.</p>
+      <div class="footer__bottom-links">
+        <button class="link-btn" type="button" data-consent-open>Privacy choices</button>
+        <span aria-hidden="true">·</span>
+        <span>Built with Hugo. No trackers load before consent.</span>
+      </div>
+    </div>
+  </div>
+</footer>

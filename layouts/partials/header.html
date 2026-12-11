@@ -1,0 +1,66 @@
+<header class="site-header" data-tour="header">
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <span class="announcement__dot" aria-hidden="true"></span>
+      <span>Independent luxury guides</span>
+      <span class="announcement__sep" aria-hidden="true">·</span>
+      <span>Authenticity first</span>
+      <span class="announcement__sep" aria-hidden="true">·</span>
+      <a href="{{ "/editorial-policy/" | relURL }}">Affiliate links disclosed</a>
+    </div>
+  </div>
+
+  <div class="container header__inner">
+    <a class="brand" href="{{ "/" | relURL }}">
+      {{ partial "logo.html" . }}
+      <span class="brand__text">
+        <span class="brand__name">{{ site.Params.brand }}</span>
+        <span class="brand__tag" aria-hidden="true">{{ site.Params.tagline }}</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Primary" data-tour="nav">
+      <ul class="nav__list">
+        {{ range site.Menus.main }}
+          {{ $active := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+          <li>
+            <a class="nav__link{{ if $active }} is-active{{ end }}" href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+          </li>
+        {{ end }}
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="icon-btn" href="{{ "/search/" | relURL }}" aria-label="Search the journal" title="Search" data-tour="search">
+        {{ partial "icon.html" "search" }}
+      </a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch theme">
+        <span class="theme-toggle__sun">{{ partial "icon.html" "sun" }}</span>
+        <span class="theme-toggle__moon">{{ partial "icon.html" "moon" }}</span>
+      </button>
+      <button class="btn btn--small btn--ghost header__tour" type="button" data-tour-start aria-label="Take the guided tour" title="Take the guided tour">
+        {{ partial "icon.html" "compass" }}
+        <span>Tour</span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span class="nav-toggle__open">{{ partial "icon.html" "menu" }}</span>
+        <span class="nav-toggle__close">{{ partial "icon.html" "close" }}</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobile-nav" data-nav hidden>
+    <nav class="container" aria-label="Mobile">
+      <ul class="mobile-nav__list">
+        {{ range site.Menus.main }}
+          {{ $active := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+          <li><a class="mobile-nav__link{{ if $active }} is-active{{ end }}" href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+      <div class="mobile-nav__actions">
+        <a class="btn btn--ghost" href="{{ "/search/" | relURL }}">{{ partial "icon.html" "search" }} Search</a>
+        <button class="btn btn--primary" type="button" data-tour-start>{{ partial "icon.html" "compass" }} Take the tour</button>
+      </div>
+    </nav>
+  </div>
+</header>

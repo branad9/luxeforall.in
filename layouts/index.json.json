@@ -1,0 +1,15 @@
+{{- $pages := where site.RegularPages "Params.noindex" "ne" true -}}
+{{- $out := slice -}}
+{{- range $pages -}}
+  {{- $content := .Plain | replaceRE `\s+` " " | strings.TrimSpace | truncate 800 -}}
+  {{- $out = $out | append (dict
+    "title" .Title
+    "url" .RelPermalink
+    "description" (.Description | default (.Summary | plainify | truncate 180))
+    "date" (.Date.Format "2006-01-02")
+    "categories" (.Params.categories | default slice)
+    "tags" (.Params.tags | default slice)
+    "content" $content
+  ) -}}
+{{- end -}}
+{{- $out | jsonify -}}

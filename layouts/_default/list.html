@@ -1,0 +1,21 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    {{ partial "breadcrumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="page-hero__lede">{{ . }}</p>{{ end }}
+  </div>
+</section>
+<section class="section section--tight">
+  <div class="container">
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+    {{ if .Pages }}
+      <div class="post-grid post-grid--two">
+        {{ range .Pages }}
+          {{ partial "post-card.html" (dict "page" . "featured" false) }}
+        {{ end }}
+      </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

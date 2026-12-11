@@ -1,0 +1,112 @@
+# ---------------------------------------------------------------------------
+# Retailer directory used by the {{< retailer "id" >}} shortcode.
+#
+# This is deliberately a short, vetted list. Add your affiliate URLs here when
+# a program approves you, then set `affiliate: true`. The shortcode will add
+# rel="sponsored nofollow" and a visible "Affiliate" label automatically.
+#
+# Keep `affiliate: false` for ordinary outbound links. Never mark a link as
+# affiliate unless you actually have an affiliate agreement for it.
+# ---------------------------------------------------------------------------
+
+watchfinder:
+  name: "Watchfinder & Co."
+  url: "https://www.watchfinder.co.uk/"
+  affiliate: false
+  note: "Pre-owned luxury watches, inspected and warrantied."
+
+chrono24:
+  name: "Chrono24"
+  url: "https://www.chrono24.com/"
+  affiliate: false
+  note: "Global watch marketplace. Vet the seller and use escrow."
+
+crown-and-calibre:
+  name: "Crown & Calibre"
+  url: "https://www.crownandcalibre.com/"
+  affiliate: false
+  note: "Pre-owned watches with authentication."
+
+bucherer:
+  name: "Bucherer"
+  url: "https://www.bucherer.com/"
+  affiliate: false
+  note: "Authorised retailer for many watch brands."
+
+wempe:
+  name: "Wempe"
+  url: "https://www.wempe.com/"
+  affiliate: false
+  note: "Authorised watch and jewellery retailer."
+
+fashionphile:
+  name: "Fashionphile"
+  url: "https://www.fashionphile.com/"
+  affiliate: false
+  note: "Pre-owned designer bags with authentication."
+
+rebag:
+  name: "Rebag"
+  url: "https://www.rebag.com/"
+  affiliate: false
+  note: "Pre-owned luxury bags, watches and jewellery."
+
+vestiaire:
+  name: "Vestiaire Collective"
+  url: "https://www.vestiairecollective.com/"
+  affiliate: false
+  note: "Peer-to-peer resale with an authentication check."
+
+therealreal:
+  name: "The RealReal"
+  url: "https://www.therealreal.com/"
+  affiliate: false
+  note: "Consignment marketplace with authentication."
+
+net-a-porter:
+  name: "NET-A-PORTER"
+  url: "https://www.net-a-porter.com/"
+  affiliate: false
+  note: "Authorised stockist for many designer labels."
+
+mr-porter:
+  name: "MR PORTER"
+  url: "https://www.mrporter.com/"
+  affiliate: false
+  note: "Authorised stockist for men's designer labels."
+
+ssense:
+  name: "SSENSE"
+  url: "https://www.ssense.com/"
+  affiliate: false
+  note: "Authorised stockist for selected designer labels."
+
+mejuri:
+  name: "Mejuri"
+  url: "https://mejuri.com/"
+  affiliate: false
+  note: "Fine jewellery in solid gold and vermeil."
+
+monica-vinader:
+  name: "Monica Vinader"
+  url: "https://www.monicavinader.com/"
+  affiliate: false
+  note: "Demi-fine jewellery and personalisation."
+
+aurate:
+  name: "AUrate"
+  url: "https://auratenewyork.com/"
+  affiliate: false
+  note: "Solid-gold fine jewellery."
+
+diptyque:
+  name: "Diptyque"
+  url: "https://www.diptyqueparis.com/"
+  affiliate: false
+  note: "Fragrance, candles and body care."
+
+aesop:
+  name: "Aesop"
+  url: "https://www.aesop.com/"
+  affiliate: false
+  note: "Considered skin, hair and body care."

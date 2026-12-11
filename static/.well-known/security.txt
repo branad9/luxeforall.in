@@ -1,0 +1,6 @@
+Contact: https://luxeforall.in/contact/
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://luxeforall.in/.well-known/security.txt
+Policy: https://luxeforall.in/security/
+Acknowledgments: https://luxeforall.in/security/

@@ -1,0 +1,11 @@
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- with index hugo.Data.retailers $id -}}
+  {{- $affiliate := and .affiliate site.Params.affiliate.enabled -}}
+  <a class="retailer-link" href="{{ .url }}" target="_blank" rel="{{ if $affiliate }}sponsored nofollow noopener noreferrer{{ else }}noopener noreferrer{{ end }}"{{ if $affiliate }} data-affiliate="true"{{ end }}>
+    <span>{{ .name }}</span>
+    {{- if $affiliate }}<span class="retailer-link__tag">Affiliate</span>{{ end -}}
+    {{ partial "icon.html" "arrow-up-right" }}
+  </a>
+{{- else -}}
+  <span class="retailer-link is-missing">{{ $id }}</span>
+{{- end -}}

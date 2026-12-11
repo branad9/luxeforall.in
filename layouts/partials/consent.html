@@ -1,0 +1,19 @@
+{{- $hasAnalytics := or site.Params.analytics.gtm_id site.Params.analytics.meta_pixel_id -}}
+<div class="consent" id="consent" data-consent hidden>
+  <div class="consent__panel" role="dialog" aria-modal="false" aria-labelledby="consent-title" aria-describedby="consent-desc">
+    <div class="consent__copy">
+      <p class="eyebrow">Your privacy</p>
+      <h2 id="consent-title">{{ if $hasAnalytics }}A quieter kind of tracking{{ else }}No tracking switched on{{ end }}</h2>
+      <p id="consent-desc">{{ if $hasAnalytics }}This site works without analytics. If you allow them, we use Google Tag Manager and the Meta Pixel to understand which guides are useful. Nothing loads before you choose.{{ else }}This site currently loads no analytics, advertising or social scripts. Nothing is collected, profiled or shared.{{ end }}</p>
+      <p class="consent__links"><a href="{{ "/cookie-policy/" | relURL }}">Cookie policy</a> <span aria-hidden="true">·</span> <a href="{{ "/privacy-policy/" | relURL }}">Privacy policy</a></p>
+    </div>
+    <div class="consent__actions">
+      {{ if $hasAnalytics }}
+        <button class="btn btn--primary" type="button" data-consent-choice="granted">Allow analytics</button>
+        <button class="btn btn--ghost" type="button" data-consent-choice="denied">Essential only</button>
+      {{ else }}
+        <a class="btn btn--ghost" href="{{ "/cookie-policy/" | relURL }}">Read the cookie policy</a>
+      {{ end }}
+    </div>
+  </div>
+</div>

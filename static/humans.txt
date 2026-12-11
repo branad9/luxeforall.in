@@ -1,0 +1,13 @@
+/* TEAM */
+  Editor: Arvind Sharma
+  Site: LuxeForAll
+  Location: Mumbai, India
+  Contact: https://luxeforall.in/contact/
+
+/* SITE */
+  Standards: HTML5, CSS3, ES2017
+  Components: Hugo, GitHub Pages
+  Software: Hugo extended
+  Language: English (India)
+  Doctype: HTML5
+  Note: Static site. No database, no server-side input, no user accounts.

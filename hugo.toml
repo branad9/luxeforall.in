@@ -1,0 +1,152 @@
+# ---------------------------------------------------------------------------
+# LuxeForAll — Hugo configuration
+# Everything a non-developer needs to change lives near the top of this file.
+# See README.md for a guided tour of the settings.
+# ---------------------------------------------------------------------------
+
+baseURL = "https://luxeforall.in/"
+locale = "en-IN"
+defaultContentLanguage = "en"
+title = "LuxeForAll"
+enableRobotsTXT = true
+enableGitInfo = false
+timeZone = "Asia/Kolkata"
+summaryLength = 32
+
+# Newest first, six posts per page.
+[pagination]
+  pagerSize = 6
+  path = "page"
+
+# Categories are the only public taxonomy. Tags stay as post metadata and feed
+# the on-site search without creating thin, low-value tag pages.
+[taxonomies]
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "LLMS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML", "RSS"]
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[sitemap]
+  changeFreq = "weekly"
+  priority = 0.5
+  filename = "sitemap.xml"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.goldmark.extensions]
+    definitionList = true
+    footnote = true
+    linkify = true
+    strikethrough = true
+    table = true
+    typographer = true
+  [markup.highlight]
+    noClasses = true
+    style = "github"
+
+# ---------------------------------------------------------------------------
+# Brand, contact and trust settings
+# ---------------------------------------------------------------------------
+
+[params]
+  brand = "LuxeForAll"
+  short_title = "LuxeForAll"
+  tagline = "Authentic luxury, considered."
+  description = "Independent, practical guides to authentic luxury watches, bags, jewellery and style — with honest value advice and clearly disclosed affiliate links."
+  keywords = [
+    "authentic luxury guide",
+    "luxury watches buying guide",
+    "designer bag resale value",
+    "fine jewellery guide",
+    "quiet luxury capsule wardrobe",
+    "luxury gifting ideas",
+    "affiliate disclosure"
+  ]
+  author = "Arvind Sharma"
+  author_role = "Editor"
+  author_bio = "Arvind Sharma writes independent buying guides about authentic luxury watches, bags, jewellery and style from Mumbai. He focuses on construction, long-term value and how to buy well without paying for hype."
+  author_location = "Mumbai, India"
+  author_image = "/images/icons/author.jpg"
+
+  # Contact: a Google Form, so the site needs no server, database or admin.
+  contact_form = "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY842G5fYnlvJljyTKQDX_ANl1DhVQ/viewform?usp=header"
+  contact_form_action = "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY842G5fYnlvJljyTKQDX_ANl1DhVQ/formResponse"
+  contact_consent = "I agree that you may store these details and share them with relevant service providers to respond to my requirement."
+  response_time = "2–3 working days"
+
+  [params.contact_entries]
+    name = "entry.634887006"
+    email = "entry.2128444486"
+    phone = "entry.301719180"
+    message = "entry.730635147"
+    source = "entry.1795361941"
+    consent = "entry.702271959"
+
+  # Analytics are off until you add an ID AND a visitor accepts analytics.
+  # Leave these empty to keep the site completely analytics-free.
+  [params.analytics]
+    gtm_id = ""
+    meta_pixel_id = ""
+
+  [params.verification]
+    google = ""
+    bing = ""
+
+  [params.social]
+    # Add only profiles you control. Empty entries are hidden automatically.
+    instagram = ""
+    pinterest = ""
+    x = ""
+    youtube = ""
+
+  [params.images]
+    og_default = "/images/og-default.jpg"
+    logo = "/images/icons/logo-512.png"
+
+  [params.affiliate]
+    # When true, the retailer shortcode adds rel="sponsored nofollow" and a
+    # visible "Affiliate" label for entries marked affiliate in data/retailers.yaml.
+    enabled = true
+    disclosure = "LuxeForAll is reader-supported. When a link is marked “Affiliate”, we may earn a commission if you buy through it, at no extra cost to you. We only recommend products and retailers we would consider ourselves."
+
+  [params.tour]
+    enabled = true
+
+# ---------------------------------------------------------------------------
+# Navigation
+# ---------------------------------------------------------------------------
+
+[[menus.main]]
+  name = "Journal"
+  pageRef = "/blog"
+  weight = 20
+
+[[menus.main]]
+  name = "Start here"
+  pageRef = "/start-here"
+  weight = 30
+
+[[menus.main]]
+  name = "FAQ"
+  pageRef = "/faq"
+  weight = 40
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 50
+
+[[menus.main]]
+  name = "Contact"
+  pageRef = "/contact"
+  weight = 60

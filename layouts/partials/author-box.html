@@ -1,0 +1,10 @@
+{{- $author := .Params.author | default site.Params.author -}}
+<aside class="author-box">
+  <img class="author-box__img" src="{{ site.Params.author_image | relURL }}" alt="Monogram of {{ $author }}" width="96" height="96" loading="lazy" decoding="async">
+  <div class="author-box__body">
+    <p class="eyebrow">Written by</p>
+    <h2 class="author-box__name">{{ $author }}</h2>
+    <p>{{ site.Params.author_bio }}</p>
+    <p class="author-box__meta">{{ partial "icon.html" "map-pin" }} {{ site.Params.author_location }} <span aria-hidden="true">·</span> <a href="{{ "/about/" | relURL }}">About the editor</a></p>
+  </div>
+</aside>

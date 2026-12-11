@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article class="page">
+  <header class="page-hero">
+    <div class="container">
+      {{ partial "breadcrumbs.html" . }}
+      <p class="eyebrow"><span class="eyebrow__rule"></span>{{ with .Params.eyebrow }}{{ . }}{{ else }}{{ .Title }}{{ end }}</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="page-hero__lede">{{ . }}</p>{{ end }}
+      {{ if not .Date.IsZero }}<p class="page-hero__meta">Last updated {{ .Lastmod.Format "January 2, 2006" }}</p>{{ end }}
+    </div>
+  </header>
+
+  <section class="section section--tight">
+    <div class="container page-layout">
+      <div class="prose">
+        {{ .Content }}
+      </div>
+      {{ partial "faq.html" . }}
+    </div>
+  </section>
+</article>
+{{ end }}

@@ -1,0 +1,40 @@
+# Pull-request checks: build the site and make sure the required outputs exist.
+# Keeps a broken post or template from reaching main.
+
+name: Build check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Hugo (extended)
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.172.0"
+          extended: true
+
+      - name: Build
+        run: hugo --minify --gc --panicOnWarning --destination public
+
+      - name: Check required outputs
+        run: |
+          set -e
+          for file in index.html sitemap.xml robots.txt llms.txt index.json 404.html CNAME; do
+            if [ ! -f "public/$file" ]; then
+              echo "Missing public/$file"
+              exit 1
+            fi
+          done
+          echo "All required outputs present."

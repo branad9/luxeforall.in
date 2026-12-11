@@ -1,0 +1,34 @@
+# {{ site.Title }}
+> {{ site.Params.description }}
+
+LuxeForAll is an independent editorial site about authentic luxury watches, bags, jewellery, style and gifting. It does not sell products, does not promote replicas or counterfeits, and marks affiliate links clearly. Contact: {{ "contact/" | absURL }}
+
+## Start here
+- [Start here]({{ "start-here/" | absURL }}): How to use this site, how we choose products and how affiliate links work.
+- [About]({{ "about/" | absURL }}): Who writes LuxeForAll and what the site stands for.
+- [Editorial policy]({{ "editorial-policy/" | absURL }}): Independence, sourcing, corrections and our no-replica policy.
+- [Affiliate disclosure]({{ "affiliate-disclosure/" | absURL }}): How the site makes money and how links are labelled.
+- [FAQ]({{ "faq/" | absURL }}): Common questions about authenticity, recommendations, privacy and contact.
+
+## Journal
+{{ range where site.RegularPages "Section" "blog" }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description | default (.Summary | plainify) }}
+{{ end }}
+## Categories
+{{ range site.Taxonomies.categories.ByCount }}
+- [{{ .Page.Title }}]({{ .Page.Permalink }}): {{ .Page.Description | default (printf "%d guides" .Count) }}
+{{ end }}
+## Site pages
+- [Journal]({{ "blog/" | absURL }}): Every published guide.
+- [Categories]({{ "categories/" | absURL }}): All categories.
+- [Search]({{ "search/" | absURL }}): Search the journal in your browser.
+- [Contact]({{ "contact/" | absURL }}): Send a question through the Google Form.
+- [Privacy policy]({{ "privacy-policy/" | absURL }})
+- [Cookie policy]({{ "cookie-policy/" | absURL }})
+- [Terms of use]({{ "terms-of-use/" | absURL }})
+- [Security]({{ "security/" | absURL }})
+
+## Optional
+- [Sitemap]({{ "sitemap.xml" | absURL }})
+- [RSS feed]({{ "index.xml" | absURL }})
+- [Site tour]({{ "tour/" | absURL }})

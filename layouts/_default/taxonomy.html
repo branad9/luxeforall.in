@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    {{ partial "breadcrumbs.html" . }}
+    <p class="eyebrow"><span class="eyebrow__rule"></span>Browse</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-hero__lede">{{ .Description | default "Every guide, grouped by the decision you are making." }}</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="category-grid category-grid--wide">
+      {{ range site.Taxonomies.categories.ByCount }}
+        <a class="category-card" href="{{ .Page.RelPermalink }}">
+          <span class="category-card__count">{{ .Count }} {{ if eq .Count 1 }}guide{{ else }}guides{{ end }}</span>
+          <h2>{{ .Page.Title }}</h2>
+          {{ with .Page.Description }}<p>{{ . }}</p>{{ end }}
+          <span class="text-link">Explore {{ .Page.Title | lower }} {{ partial "icon.html" "arrow-right" }}</span>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
