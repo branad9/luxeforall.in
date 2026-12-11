@@ -2,6 +2,10 @@
 {{- $home := site.Home.Permalink -}}
 {{- $orgID := printf "%s#organization" $home -}}
 {{- $siteID := printf "%s#website" $home -}}
+{{- $pageURL := $page.Permalink -}}
+{{- if or (eq $page.Kind "section") (eq $page.Kind "term") -}}
+  {{- with $page.Paginator -}}{{- if gt .PageNumber 1 -}}{{- $pageURL = .URL | absURL -}}{{- end -}}{{- end -}}
+{{- end -}}
 {{- $sameAs := slice -}}
 {{- range $name, $url := site.Params.social -}}{{- with $url -}}{{- $sameAs = $sameAs | append . -}}{{- end -}}{{- end -}}
 
@@ -54,8 +58,8 @@
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "@id" (printf "%s#breadcrumb" $page.Permalink) "itemListElement" $items) -}}
   {{- $graph = $graph | append (dict
     "@type" "WebPage"
-    "@id" (printf "%s#webpage" $page.Permalink)
-    "url" $page.Permalink
+    "@id" (printf "%s#webpage" $pageURL)
+    "url" $pageURL
     "name" $page.Title
     "description" $desc
     "isPartOf" (dict "@id" $siteID)

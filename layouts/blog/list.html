@@ -21,7 +21,7 @@
       {{ end }}
     </div>
 
-    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+    {{ $paginator := .Paginator }}
     {{ if $paginator.Pages }}
       <div class="post-grid post-grid--two" data-tour="journal-list">
         {{ range $paginator.Pages }}

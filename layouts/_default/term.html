@@ -19,7 +19,7 @@
       {{ end }}
     </div>
 
-    {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+    {{ $paginator := .Paginator }}
     {{ if $paginator.Pages }}
       <div class="post-grid post-grid--two">
         {{ range $paginator.Pages }}
