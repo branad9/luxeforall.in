@@ -2,7 +2,7 @@
 title: "How to Buy Authentic Luxury Online (and Avoid Counterfeits)"
 description: "A practical authentication and safe-payment guide for buying luxury watches, bags and jewellery online — without relying on logos, receipts or hope."
 date: 2026-11-11
-lastmod: 2026-11-11
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["guides"]
 tags: ["authentication", "counterfeits", "safe payment", "pre-owned luxury", "buying online"]
@@ -89,6 +89,16 @@ Compare the asking price with:
 
 A price that is 40 percent below a liquid market is not a bargain; it is a question. Ask why. “I need a quick sale” is not a provenance story.
 
+### What authentication costs in India
+
+Authentication is usually a flat fee, not a percentage of the item. As of December 2026, a sensible budget:
+
+- **₹50,000–₹2,00,000 item:** ₹1,500–₹4,000 for a written authentication or valuation from a specialist.
+- **₹2,00,000–₹10,00,000 item:** ₹3,000–₹8,000 for a brand specialist, plus a physical inspection where possible.
+- **₹10,00,000 and above:** ₹8,000–₹25,000 for an in-person appraisal, gemological check or auction-house opinion. On a watch, add the cost of a movement inspection if the seller allows it.
+
+For jewellery, a lab report on the main stone is separate from the metal valuation. For bags, a photo-based opinion is cheaper but weaker than an in-hand inspection. Build the fee into your offer before you agree a price, and ask what the report actually guarantees.
+
 ## Payment protection
 
 Use a payment method that gives you recourse:
@@ -111,6 +121,22 @@ Avoid bank transfer, crypto, gift cards and “friends and family” payments. T
 - Price far below market with a dramatic story.
 - Any listing that uses “replica”, “mirror”, “first copy” or “super clone”.
 - A return policy that excludes the exact issue you are worried about.
+
+## Authentication in India
+
+The checks are universal, but the Indian paperwork is specific:
+
+- **Invoice.** A legitimate seller issues a GST invoice with the legal name, GSTIN, HSN code, serial or reference, description and price. A cash memo with no GSTIN is a warning, not a shortcut.
+- **Warranty.** For a watch, the card should be dated, stamped or digitally activated, and the serial should match. Ask the brand’s India service centre whether it will service the reference; an “international warranty” is not automatic local cover.
+- **Jewellery.** Check the BIS hallmark, purity mark, jeweller’s mark and HUID, then verify the HUID in the BIS CARE app. A diamond certificate should be checkable on the lab’s own website.
+- **Bags.** There is no central registry. Buy from a boutique or a platform with a written authenticity guarantee, and use a specialist for a high-value pre-owned piece.
+- **Recourse.** Keep the listing, messages, invoice and payment record. The Consumer Protection Act, 2019 and the National Consumer Helpline (1915) are the practical route for a misdescribed item; a card chargeback is easier when the transaction is documented.
+
+Indian platforms differ sharply. Tata CLiQ Luxury states that new stock is sourced through official channels; Confidential Couture offers a six-month authenticity refund but deductions on returns; Jay’s Watch Store sells pre-owned watches with no returns and a six-month movement warranty. Read the specific policy, not the homepage badge. The [India hub](/india/) compares the current terms.
+
+{{< india-tax >}}
+
+**After you buy.** In the monsoon, keep leather in a breathable dust bag with a renewable silica pack and never in sealed plastic. For a watch, check the crown, pressure-test if a service is due and dry it with a soft cloth if it gets wet. Humidity damages the seal and the strap long before it damages the case.
 
 ## If something goes wrong
 

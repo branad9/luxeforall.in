@@ -2,7 +2,7 @@
 title: "Pre-Owned Luxury in India: Buy the History, Not Just the Item"
 description: "A practical guide to buying pre-owned luxury in India: sourcing, authentication, paperwork, import duty, payment protection and fair pricing."
 date: 2026-12-12
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["guides"]
 tags: ["pre-owned luxury", "india", "authentication", "resale", "buying guide", "import duty"]
@@ -53,6 +53,10 @@ The Indian pre-owned market has three broad routes:
 3. **Auctions.** Good for rare pieces, but you need to understand condition, buyer's premium and the lack of a return window.
 
 International platforms add choice, but also shipping, duty and the difficulty of returning an item across borders. Factor all of that into the price before you decide it is a bargain.
+
+As of December 2026, the Indian platforms worth knowing have different protections. **Tata CLiQ Luxury** sells authorised new stock and runs the ReLoved pre-owned watch store with Jay’s Watch Store authentication and condition notes. **Confidential Couture** authenticates bags in-house, offers a six-month refund if an item is proven inauthentic and a tiered buyback, but returns carry deductions. **Jay’s Watch Store** sells authenticated pre-owned watches with no returns and a six-month movement warranty. The [India hub](/india/) keeps the current terms in one table.
+
+{{< india-tax >}}
 
 ## Authenticate the seller first
 
@@ -105,6 +109,17 @@ Compare three numbers:
 
 Asking prices are not sold prices. A listing can sit online for months at an optimistic number. Where possible, use completed sales, auction results or a dealer's recent transactions.
 
+What a pre-owned budget buys in India, as of December 2026:
+
+| Budget | What it usually covers |
+| --- | --- |
+| ₹25,000–₹1,00,000 | Entry quartz and automatic watches, contemporary designer bags, silver and vermeil jewellery. Condition and completeness decide value. |
+| ₹1,00,000–₹5,00,000 | Entry luxury watches, classic leather bags and diamond studs. Buy a recent service and a written condition report, not just a low price. |
+| ₹5,00,000–₹25,00,000 | Fine watches, exotic leather, high jewellery and discontinued references. Provenance and paperwork carry real money here. |
+| ₹25,00,000 and above | Complications, limited editions and estate pieces. Use a specialist dealer, an independent authentication and an insurer before the money moves. |
+
+These bands are a map, not a valuation. A no-return watch at the bottom of a band can cost more than a serviced one near the top.
+
 Then add the costs the asking price does not include:
 
 - Authentication.
@@ -148,6 +163,8 @@ Check the return window and what it covers. “Returns accepted” may exclude i
 **Jewellery.** Check the certificate, hallmark, stone settings and any resizing. A resized ring can be fine, but the work should be disclosed. Buy from a jeweller who can verify the stone.
 
 **Clothing and accessories.** Check alterations, odours, stains and repairs. Dry-cleaning can hide damage temporarily; inspect in daylight.
+
+**Storage after purchase.** Pre-owned leather and watches arrive with unknown storage history, so humidity is a real risk. Keep bags in a breathable dust bag with a renewable silica pack, never sealed plastic, and store them off damp walls during the monsoon. For a watch, check the crown and gaskets, pressure-test if a service is due, and keep it in a dry case rather than a bathroom cabinet.
 
 ## Red flags
 

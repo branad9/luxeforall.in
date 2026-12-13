@@ -2,7 +2,7 @@
 title: "How to Spot a Fake Designer Bag: 12 Checks That Actually Matter"
 description: "A practical authentication checklist for designer bags: leather, stitching, hardware, serials, receipts and the red flags to check before you pay."
 date: 2026-12-12
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["bags"]
 tags: ["fake designer bags", "authentication", "counterfeits", "pre-owned bags", "buying guide", "india"]
@@ -84,9 +84,25 @@ Be wary of sellers who send only styled photos, refuse new angles or answer ques
 
 ## Authentication and payment
 
-For a bag above roughly ₹50,000, budget for a professional authentication. Choose a service that specialises in the brand, ask what the report covers and keep the written opinion. If the seller refuses to allow an authentication before payment, that is information too.
+For a bag above roughly ₹50,000, budget for a professional authentication. As a working guide for December 2026, set aside ₹1,500–₹4,000 on a ₹50,000–₹2,00,000 bag, ₹3,000–₹8,000 on a ₹2,00,000–₹10,00,000 bag, and ₹8,000–₹25,000 on anything above that. Choose a service that specialises in the brand, ask what the report covers and keep the written opinion. If the seller refuses to allow an authentication before payment, that is information too.
 
 Pay with a method that offers recourse. A credit card, a platform with buyer protection or an escrow service gives you a path if the bag is not as described. Avoid paying a stranger by direct transfer. Keep the listing, messages and photographs; they are your evidence if something goes wrong.
+
+## Buying safely in India
+
+The global checks apply, but the Indian route adds paperwork and local recourse:
+
+- **Buy the seller’s invoice, not the story.** A legitimate seller issues a GST invoice with the legal name, GSTIN, HSN code, description and price. A cash memo with no GSTIN is a warning.
+- **Know what a “certificate” is worth.** There is no government registry for designer bags. A platform’s written authenticity guarantee is stronger than a laminated card from an unknown authenticator.
+- **Use an established platform for high-value pre-owned.** Confidential Couture authenticates in-house and offers a six-month refund if an item is proven inauthentic, but returns carry deductions and some items are final sale. Read both policies before paying. Tata CLiQ Luxury sells authorised new stock. For a new bag, the brand boutique is the cleanest route; India has no large authorised multi-brand discounter for luxury leather goods.
+- **Pay with recourse.** A credit card chargeback or a platform’s buyer protection is your practical remedy. Avoid cash, crypto and personal transfers.
+- **Keep the evidence.** Save the listing, messages, invoice, photographs and payment record. The Consumer Protection Act, 2019 and the National Consumer Helpline (1915) are the starting points for a misdescribed item.
+
+Most leather bags carry 18% GST, included in the Indian shelf price. If you buy abroad, the 38.5% baggage duty above the ₹75,000 allowance can erase the saving; a courier parcel gets no allowance at all. The [India hub](/india/) has the route-by-route maths.
+
+{{< india-tax >}}
+
+After the bag is yours, treat humidity as part of authenticity: store it in a breathable dust bag with a renewable silica pack, never sealed plastic, and keep it off damp walls during the monsoon.
 
 ## If it turns out to be fake
 

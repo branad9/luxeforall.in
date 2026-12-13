@@ -59,7 +59,7 @@ Quartz watches are different. A battery typically lasts two to three years, and 
 
 ## What it costs in India
 
-The ranges below are indicative for a standard movement service, excluding parts, polishing and tax. They are meant to help you judge a quote, not to replace one.
+The ranges below are indicative as of December 2026 for a standard movement service, excluding parts, polishing and tax. They are meant to help you judge a quote, not to replace one.
 
 | Watch type | Typical service range | What affects the price |
 | --- | --- | --- |
@@ -72,6 +72,10 @@ The ranges below are indicative for a standard movement service, excluding parts
 Add 18% GST where applicable. Polishing, a new crystal, a crown or a bracelet repair can add several thousand rupees. A watch that needs a new dial, hands or a rare component can cost far more than the service itself.
 
 The cheapest quote is not automatically the best value. Ask what is included, what is excluded and whether the price is a fixed estimate or an open-ended hourly rate.
+
+{{< india-tax >}}
+
+Time the service around the monsoon. A watch that is due for seals should be pressure-tested before June, not after the first soaking. If the crystal fogs, stop wearing it and have it opened by a watchmaker; delay turns a gasket job into a movement rebuild.
 
 ## Authorised centre or independent watchmaker?
 

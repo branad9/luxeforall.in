@@ -63,9 +63,10 @@ summaryLength = 32
   brand = "LuxeForAll"
   short_title = "LuxeForAll"
   tagline = "Authentic luxury, considered."
-  description = "Independent, practical guides to authentic luxury watches, bags, jewellery and style — with honest value advice and clearly disclosed affiliate links."
+  description = "Independent, practical guides to authentic luxury watches, bags and jewellery for India — with rupee budgets, dealer checks, duty guidance and clear affiliate disclosure."
   keywords = [
     "authentic luxury guide",
+    "luxury buying guide india",
     "luxury watches buying guide",
     "designer bag resale value",
     "fine jewellery guide",
@@ -126,6 +127,11 @@ summaryLength = 32
 # ---------------------------------------------------------------------------
 # Navigation
 # ---------------------------------------------------------------------------
+
+[[menus.main]]
+  name = "India"
+  pageRef = "/india"
+  weight = 10
 
 [[menus.main]]
   name = "Journal"

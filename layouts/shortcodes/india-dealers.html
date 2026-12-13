@@ -1,0 +1,30 @@
+{{- $checked := hugo.Data.india.checked | default "December 2026" -}}
+<div class="india-directory">
+  <table>
+    <caption>Indian dealers and platforms — policies checked {{ $checked }}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Seller</th>
+        <th scope="col">Category and coverage</th>
+        <th scope="col">Authentication</th>
+        <th scope="col">Returns</th>
+        <th scope="col">Policy</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{- range hugo.Data.india.dealers }}
+      <tr>
+        <td>
+          <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
+          <span class="india-directory__note">{{ .note }}</span>
+        </td>
+        <td>{{ .category }}<span class="india-directory__note">{{ .coverage }}</span></td>
+        <td>{{ .authentication }}</td>
+        <td>{{ .returns }}</td>
+        <td><a href="{{ .policy }}" target="_blank" rel="noopener noreferrer">Seller policy</a></td>
+      </tr>
+      {{- end }}
+    </tbody>
+  </table>
+  <p class="india-directory__foot">Policies checked {{ $checked }}. Return windows and authentication promises change; confirm them on the seller’s page before you pay. Inclusion is not an endorsement or an affiliate link.</p>
+</div>

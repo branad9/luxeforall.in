@@ -2,7 +2,7 @@
 title: "How to Buy Your First Luxury Watch: A Practical 2026 Guide"
 description: "A calm, practical guide to buying your first authentic luxury watch: budget, movement, case size, paperwork, pre-owned risks and where to buy safely."
 date: 2026-12-09
-lastmod: 2026-12-09
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["watches"]
 tags: ["luxury watches", "first watch", "pre-owned watches", "watch buying guide", "authentication"]
@@ -94,6 +94,22 @@ The safest route is usually an authorised dealer. For pre-owned, established pla
 {{< retailer "bucherer" >}} and {{< retailer "wempe" >}} are authorised retailers for a number of brands. {{< retailer "watchfinder" >}} and {{< retailer "crown-and-calibre" >}} specialise in pre-owned watches. {{< retailer "chrono24" >}} is a large marketplace: it can be useful, but the seller and escrow terms matter more than the listing photos.
 
 Whichever route you choose, read the return policy before paying. “Final sale” on a high-value watch is a warning, not a convenience.
+
+## Buying your first watch in India
+
+Indian pricing changes the arithmetic, so start with a landed-cost budget rather than a foreign sticker price. As of December 2026, a sensible first-watch map looks like this:
+
+- **₹25,000–₹1,00,000.** Well-made quartz and entry automatics from established brands. Sapphire crystal and 100 m water resistance are realistic; a fashion watch with a luxury name is not the same thing.
+- **₹1,00,000–₹3,00,000.** Serious automatics, better finishing and a movement with a documented service path. At this level, service access and resale depth matter as much as the dial.
+- **₹3,00,000 and above.** Entry luxury and beyond. Buy from a brand boutique or an authorised dealer with an in-house watchmaker, and confirm the India service entity before you pay.
+
+Ethos, Helios and Zimson are established authorised multi-brand routes; Tata CLiQ Luxury sells authorised stock online. Brand boutiques are the cleanest route for a specific reference. Ask for a GST invoice showing the serial number and a warranty card stamped or activated by the dealer. A watch bought abroad may carry an international warranty that the Indian service centre will not honour, so confirm in writing first.
+
+If you buy overseas, the baggage allowance and 38.5% duty change the real price. The [India hub](/india/) sets out the route-by-route maths before you decide that Dubai is cheaper.
+
+{{< india-tax >}}
+
+**Monsoon note.** Humidity is harder on a watch than a hot day. Check that the crown is fully closed, replace hardened gaskets and pressure-test before the rains if a service is due. Swap a leather strap for rubber or steel in the wet months; if the crystal fogs, stop wearing the watch and have it opened by a watchmaker.
 
 ## Red flags worth walking away from
 

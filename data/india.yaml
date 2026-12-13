@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+# India dealer and platform directory.
+#
+# Rendered by the {{< india-dealers >}} shortcode on /india/. Policies change
+# often, so every entry records what was checked and points to the seller's own
+# policy page. Update `checked` whenever you re-verify the list.
+# ---------------------------------------------------------------------------
+
+checked: "December 2026"
+
+dealers:
+  - name: "Ethos Watch Boutiques"
+    url: "https://www.ethoswatches.com/"
+    category: "New watches"
+    coverage: "50+ boutiques across India; online delivery"
+    authentication: "Authorised retailer for 50+ watch brands. Brand warranty and GST invoice."
+    returns: "Reported 3-day window to request an exchange or replacement; no refund option reported. Confirm on the product page before paying."
+    policy: "https://www.ethoswatches.com/help-centre-faqs/"
+    note: "The strongest route for trying a watch on the wrist. Ask for the warranty card to be stamped and activated in front of you."
+
+  - name: "Tata CLiQ Luxury"
+    url: "https://luxury.tatacliq.com/"
+    category: "New watches, bags and jewellery; pre-owned watches"
+    coverage: "Online, pan-India; ReLoved store for pre-owned watches"
+    authentication: "Platform states that new stock is sourced through official channels. ReLoved watches carry a Jay’s Watch Store authenticity certificate and condition notes."
+    returns: "Watches generally 10 days; pre-loved watches 7 days. The product page governs, and some brands are excluded."
+    policy: "https://www.tataque.com/adminstatic/html/Return_Policy-lux.html"
+    note: "A marketplace, so the seller and the product-page terms matter more than the platform logo."
+
+  - name: "Helios (Titan)"
+    url: "https://www.helioswatchstore.com/"
+    category: "New watches"
+    coverage: "280+ stores; online"
+    authentication: "Authorised sourcing through brands and distributors; Titan-backed."
+    returns: "Exchange-only on eligible online orders, currently 30 days. No refunds. A complete unboxing video is required to claim an exchange."
+    policy: "https://www.helioswatchstore.com/faq.html"
+    note: "Read the exchange-only rule before you buy. It is not a try-at-home policy."
+
+  - name: "Zimson"
+    url: "https://zimsonwatches.com/"
+    category: "New watches"
+    coverage: "Tamil Nadu and South India stores; online"
+    authentication: "Authorised retailer since 1948; GST invoicing."
+    returns: "Policy pages conflict: marketing mentions returns and exchanges, while the refund policy says sold products cannot be returned and defects must be reported within 24 hours. Get the terms in writing."
+    policy: "https://zimsonwatches.com/policies/refund-policy"
+    note: "Useful for regional stock and brand access. Confirm the return position by email before dispatch."
+
+  - name: "Jay’s Watch Store"
+    url: "https://www.jayswatchstore.com/"
+    category: "Pre-owned watches"
+    coverage: "Mumbai (Bandra and Lower Parel), Ahmedabad, Bengaluru; online"
+    authentication: "In-house authentication, certificate and written condition report."
+    returns: "No returns. Six-month warranty covering movement defects only."
+    policy: "https://www.jayswatchstore.com/terms_and_condtion"
+    note: "A no-return policy makes the pre-purchase inspection everything. See the watch in person or pay for an independent check first."
+
+  - name: "Confidential Couture"
+    url: "https://confidentialcouture.com/"
+    category: "Pre-owned bags and accessories"
+    coverage: "Delhi and Mumbai; online across India"
+    authentication: "In-house team plus independent authenticators. Six-month full refund if an item is proven inauthentic; tiered buyback for five years."
+    returns: "Seven-day return window reported, with deductions (5% under ₹50,000, 2% above, plus a ₹500 reverse fee). International orders and final-sale items are not returnable."
+    policy: "https://confidentialcouture.com/pages/return-exchange"
+    note: "Read the authenticity guarantee and the return deductions together. The guarantee is not the same as a no-questions return."
+
+  - name: "CaratLane"
+    url: "https://www.caratlane.com/"
+    category: "New jewellery"
+    coverage: "200+ stores; online"
+    authentication: "BIS-hallmarked gold, certified diamonds and GIA reports for solitaires."
+    returns: "15-day returns and lifetime exchange, subject to category exclusions."
+    policy: "https://www.caratlane.com/returns-exchanges"
+    note: "Check the HUID in the BIS CARE app on delivery, not just the invoice."
+
+  - name: "Tanishq"
+    url: "https://www.tanishq.co.in/"
+    category: "New jewellery"
+    coverage: "Pan-India stores; online"
+    authentication: "BIS-hallmarked gold and a certificate of authenticity."
+    returns: "Seven days to report a return for Tanishq products and 30 days for Mia; lifetime exchange at stores under the prevailing terms. Exchange is not available on online orders."
+    policy: "https://www.tanishq.co.in/returns.html"
+    note: "Exchange valuation deducts making charges and taxes. Understand that before treating jewellery as liquid."

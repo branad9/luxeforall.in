@@ -2,7 +2,7 @@
 title: "Your First Luxury Watch in India: A Budget Guide from ₹25,000 to ₹2,00,000"
 description: "A practical India-focused guide to buying a first quality watch: what each budget band buys, authorised dealers, GST invoices, warranty and servicing."
 date: 2026-12-11
-lastmod: 2026-12-11
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["watches"]
 tags: ["first watch", "india", "watch budget", "authorised dealer", "warranty", "buying guide"]
@@ -38,7 +38,7 @@ Also decide between quartz and automatic. Quartz is accurate and cheap to mainta
 
 ## What each budget band usually covers
 
-These are broad, indicative ranges, and they vary by brand and the exchange rate.
+These are broad, indicative ranges as of December 2026, and they vary by brand and the exchange rate.
 
 **Around ₹25,000 to ₹50,000.** This band usually covers well-made quartz watches from established makers, and some entry-level automatics. Look for sapphire or hardened crystals, solid construction and a clear warranty. It is a sensible place to buy a first watch if you want something reliable without a big commitment.
 
@@ -60,6 +60,15 @@ These bands are not rules. A watch at a lower price can be excellent, and a more
 
 **Pre-owned.** It can offer better value, but you need to check papers, polishing, parts and the seller’s return policy.
 
+### India dealer notes
+
+- **Ethos** is the broadest authorised multi-brand route. Its online exchange window is short — reported as three days in 2026, with no refund option — so confirm the terms on the product page.
+- **Helios** is exchange-only on eligible online orders, currently 30 days, with no refunds. It is not a buy-to-try service.
+- **Tata CLiQ Luxury** generally allows 10 days on watches, but the product page governs and some brands are excluded.
+- **Jay’s Watch Store** sells authenticated pre-owned watches with no returns and a six-month movement warranty. Inspect before you pay.
+
+Ask each seller for a GST invoice with the serial number and a warranty card stamped or activated in front of you. The [India hub](/india/) compares the current terms.
+
 ## The invoice and the warranty
 
 Two documents protect you.
@@ -79,6 +88,14 @@ The purchase price is not the whole cost.
 - **Insurance.** Consider it for valuable watches.
 
 Include these costs when you set your budget.
+
+## The landed cost and the monsoon
+
+If you buy abroad, compare the landed cost, not the shelf price. In hand baggage, a resident generally gets a ₹75,000 allowance and pays 38.5% on the excess; by courier there is no allowance and IGST applies. A Swiss-origin watch with TEPA proof may attract 15.71% customs duty in 2026, including the social welfare surcharge, instead of the standard rate. The [India hub](/india/) has worked examples.
+
+{{< india-tax >}}
+
+Before the monsoon, check the crown and gaskets and pressure-test the watch if a service is due. Swap leather for rubber or steel in the rain; if the crystal fogs, stop wearing it and have it opened by a watchmaker.
 
 ## Size and fit
 

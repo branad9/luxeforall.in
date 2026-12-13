@@ -2,7 +2,7 @@
 
 Last updated: **2026-12-13**
 Branch: `main`
-Deployment: **live** at <https://luxeforall.in/> from commit `b34b07a`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
+Deployment: **live** at <https://luxeforall.in/> from commit `c0bbbfb`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
 Workflow run: [49050515410](https://github.com/branad9/luxeforall.in/actions/runs/49050515410) — success.
 
 ---
@@ -68,6 +68,19 @@ Six new long-form guides were added on 2026-12-13, one per category, each with s
 - New internal links connect the batch to the existing guides; all resolve.
 - The India watch guide description was shortened to fit the meta-description range.
 
+### India scope (local, uncommitted)
+
+The whole site now speaks to Indian buyers, not just the six India-first guides. This work is built and verified locally but **not committed or pushed**, pending authorisation.
+
+- **`/india/` hub.** A pillar page with rupee budget bands from ₹25,000 to the UHNI tier, an authorised-dealer and resale-platform directory, GST and import-duty explainers, worked duty examples, authenticity and invoice/warranty guidance, service-centre advice, monsoon care, a private-client section and official-source links.
+- **`data/india.yaml`.** A single source for eight dealers and platforms — Ethos, Tata CLiQ Luxury, Helios, Zimson, Jay’s Watch Store, Confidential Couture, CaratLane and Tanishq — with authentication, return terms, policy URLs and a “checked December 2026” date.
+- **Two shortcodes.** `india-dealers.html` renders the policy table; `india-tax.html` renders the dated GST/duty summary. Every guide uses the tax block so the volatile rates live in one place.
+- **Every guide has INR bands.** Added India-specific ranges to all thirteen posts, including the three that previously had no India coverage (global first-watch guide, bag resale, authentication) and the two with only passing mentions (vermeil jewellery, quiet-luxury capsule). The four guides that still lacked explicit bands — diamond, authentication, pre-owned and fake-bag — gained dated budget tables.
+- **Dated figures and sources.** GST 18% on watches, 3% on precious-metal jewellery and 1.5% on cut and polished diamonds (CBIC Notification 9/2025-Central Tax (Rate), effective 22 September 2025). Baggage allowance ₹75,000 / ₹25,000 and 38.5% duty on the excess (Baggage Rules, 2026; Notification 26/2016-Customs). TCS 1% above ₹10 lakh (CBDT Notification 36/2025). Swiss-origin TEPA duty path from 15.71% in 2026 to zero by 2031. Commercial cargo watch duty about 43.96% before freight.
+- **Authenticity and care.** Invoice/GSTIN/HSN checks, warranty limits in India, BIS hallmark and HUID verification, platform authentication promises, consumer recourse, authorised versus independent watchmakers, and monsoon storage for bags, watches, jewellery and clothing.
+- **Navigation and discovery.** India is in the primary menu, the home page has an India band, Start Here explains the hub, the LLM summary links it, and the sitemap/search index include it.
+- **Cover.** A new 1200×630 India hub cover in the house style.
+
 ### Privacy, security and consent
 
 - No analytics IDs are configured. No GTM, GA or Meta requests are made. Consent panel reports “No tracking switched on”.
@@ -112,7 +125,17 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 
 | Check | Result |
 | --- | --- |
-| Production build (`hugo --minify --gc --panicOnWarning --environment production --baseURL https://luxeforall.in/`) | Pass — 47 pages, 26 static files, 7 redirect aliases |
+| Production build (`hugo --minify --gc --panicOnWarning --environment production --baseURL https://luxeforall.in/`) | Pass — 48 pages, 27 static files, 7 redirect aliases |
+| `/india/` hub | Pass — page builds at 49 KB with budgets, dealer table, tax block, FAQ and official sources; canonical `https://luxeforall.in/india/` |
+| India scope across all 13 guides | Pass — every guide contains rupee bands, an India section and the dated `india-tax` block; 0 posts with zero INR coverage |
+| Dealer and platform table | Pass — all 8 entries render with authentication, returns, policy URL and “checked December 2026” |
+| Internal link crawl | Pass — 49 links checked, 0 errors |
+| JSON-LD parse | Pass — 0 errors; the hub emits WebPage, BreadcrumbList and FAQPage |
+| Unique titles and H1s | Pass — 38 unique titles, no duplicates; descriptions all 50–170 characters |
+| UTF-8 content | Pass — rupee signs and curly quotes render correctly in built HTML |
+| Sitemap and LLM summary | Pass — `/india/` is in `sitemap.xml`, `llms.txt` links the hub, and the search index includes it |
+| Lighthouse on `/india/` | Pass — Accessibility 100, Best Practices 100, SEO 100; 0 failures |
+| Mobile layout at 375 px | Pass — no horizontal page overflow; the dealer table scrolls inside its own container; the home India band stacks |
 | Attribution scan of `public/` (`Hugo`, `GitHub`, `generator`, `Powered by`) | Pass — 0 matches in HTML, XML, TXT and JSON apart from the privacy-policy hosting disclosure |
 | Live attribution check (`https://luxeforall.in/`) | Pass — no `<meta name="generator">`; footer reads “No trackers load before consent.” |
 | `<meta name="generator">` on every HTML page | Pass — absent; `disableHugoGeneratorInject = true` |
@@ -161,17 +184,17 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 3. **Optional analytics.** Add a GTM or Meta Pixel ID in `hugo.toml` only after a privacy review, then update the cookie table if other tools are added.
 4. **Optional social profiles.** `[params.social]` is intentionally empty; add only accounts you control.
 5. **Full response headers.** GitHub Pages ignores `static/_headers`, so the live response has no HSTS, `X-Frame-Options`, `frame-ancestors` or `Permissions-Policy` header. The CSP is delivered by `<meta>`. For the missing headers, put Cloudflare (or a similar proxy) in front of Pages.
-6. **Blog batch is published.** The six new guides, seven covers and the shortened India description are live in `b34b07a`.
+6. **India scope is local only.** The `/india/` hub, dealer data, shortcodes, guide additions, navigation, cover and status edit are built and verified in the working tree. They are deliberately **not committed or pushed** until the owner authorises publication.
 7. **Optional:** add real affiliate relationships to `data/retailers.yaml` once approved, then mark only the affected posts `affiliate: true`. No retailer is currently configured as affiliate.
 
 ## Repository state
 
-- `main` is at `b34b07a` ("Add six India-focused luxury guides"), pushed to `origin/main` and deployed successfully.
+- `main` is at `c0bbbfb` ("Update status after blog publication"), pushed to `origin/main`; the live site reflects `b34b07a` plus that status-only follow-up.
 - GitHub Pages source is **GitHub Actions**.
 - The category-filter fix (`80c5d99`) is committed and live; `/categories/watches/` now lists both watch guides.
 - The attribution cleanup (`2c9f7aa`) is committed and live: footer credit, generator meta, RSS generator and security-page references are removed.
-- The blog expansion (`b34b07a`) is committed and live: six new posts, seven new covers, the India cover/description fix and this status update.
-- Working tree is clean apart from this status edit.
+- The blog expansion (`b34b07a`) is committed and live: six new posts, seven new covers, the India cover/description fix and the status update.
+- The India scope is present in the working tree but **uncommitted**: `content/india.md`, `data/india.yaml`, two shortcodes, thirteen edited guides, CSS, navigation, home, LLM summary and the new cover.
 - Generated `public/`, `resources/` and `.hugo_build.lock` are ignored.
 - No secrets, API keys or service-account files are present.
 - The final production build in `public/` uses `https://luxeforall.in/`, not a localhost base URL. Rebuild with the explicit `--baseURL` command after running `hugo server`, because the dev server injects localhost canonicals.

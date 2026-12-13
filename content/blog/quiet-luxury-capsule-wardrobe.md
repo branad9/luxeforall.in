@@ -2,7 +2,7 @@
 title: "The Quiet Luxury Capsule: 12 Pieces That Earn Their Place"
 description: "A practical quiet luxury capsule wardrobe: 12 versatile pieces, the fabrics and fit details that matter, and how to calculate cost per wear."
 date: 2026-11-19
-lastmod: 2026-11-19
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["style"]
 tags: ["quiet luxury", "capsule wardrobe", "wardrobe essentials", "cost per wear", "tailoring"]
@@ -90,6 +90,20 @@ This is not an argument for spending more. It is an argument for buying things y
 ## Buy secondhand where it makes sense
 
 Outerwear, bags and jewellery are often excellent secondhand purchases. A wool coat can be relined; a leather bag can be conditioned; a gold chain can be cleaned. Check condition, provenance and return terms. For watches and designer bags, use the authentication advice in our [buying guide](/blog/how-to-authenticate-luxury-online/).
+
+## Building the capsule in India
+
+Indian retail adds heat, humidity and a wide range of tailoring quality. As of December 2026, a realistic capsule budget:
+
+- **₹15,000–₹40,000.** A good cotton or linen shirt, trousers and a leather belt or shoes from an established maker.
+- **₹40,000–₹1,50,000.** A tailored jacket, a wool coat or a good bag. Fabric and alterations matter more than the label.
+- **₹1,50,000 and above.** Made-to-measure, better cloth and pieces from houses with repair depth.
+
+For new clothing, brand boutiques and authorised stockists are the clean route; Tata CLiQ Luxury covers authenticated designer stock. Most apparel above ₹2,500 carries 18% GST, while lower-priced apparel is 5% under the September 2025 rate changes; the HSN code on the invoice is the authority. If you import, the baggage allowance and duty apply.
+
+Monsoon changes the capsule more than winter does. Choose fabrics that dry quickly, rotate shoes, use cedar trees and give jackets a day to breathe. Keep a breathable garment bag for wool and a silica pack in the cupboard; never store leather in sealed plastic.
+
+{{< india-tax >}}
 
 ## What to avoid
 

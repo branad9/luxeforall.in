@@ -2,7 +2,7 @@
 title: "Luxury Wedding Gifting in India: A Budget Guide That Avoids Waste"
 description: "How to choose a luxury wedding gift in India at any budget: cash vs objects, registries, group gifts, monogramming, presentation and etiquette."
 date: 2026-12-12
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["gifting"]
 tags: ["wedding gifts", "luxury gifting", "india", "etiquette", "budget", "gift guide"]
@@ -55,7 +55,7 @@ An object can be more personal, but it carries risk: duplicates, style mismatch 
 
 ## Budget bands
 
-These are indicative, not rules. Adjust for your relationship, city and circumstances.
+These are indicative as of December 2026, not rules. Adjust for your relationship, city and circumstances.
 
 | Budget | Good options |
 | --- | --- |
@@ -65,6 +65,19 @@ These are indicative, not rules. Adjust for your relationship, city and circumst
 | ₹50,000+ | A significant piece of jewellery or a watch, a group gift, a honeymoon contribution, art, a bespoke object |
 
 At the top of the range, buy from an authorised retailer and keep the invoice and warranty. Authenticity matters more than a logo, especially for jewellery and watches.
+
+## Tax, hallmark and delivery
+
+A valuable gift needs the same paperwork as a purchase. As of December 2026:
+
+- **Jewellery:** precious-metal jewellery carries 3% GST and cut and polished diamonds 1.5%. Ask for the BIS hallmark and HUID, and check the HUID in the BIS CARE app before the card is written. Tanishq and CaratLane are the scaled, hallmark-led routes; a trusted local jeweller can handle bespoke work.
+- **Watches:** GST is 18%. The invoice should show the serial number and the warranty card should be stamped or activated. Confirm the India service route before gifting a watch bought abroad. Ethos, Helios and Tata CLiQ Luxury are the main authorised routes.
+- **Bags and accessories:** most leather goods carry 18% GST. Keep the gift receipt, because size, colour and taste are personal.
+- **Gifts from abroad:** a courier parcel gets no ₹75,000 baggage allowance. Duty and IGST can apply, and the couple may be asked to pay before delivery. A gift carried in hand baggage uses the traveller’s allowance. Do not under-declare.
+
+Give the invoice and warranty to the couple separately from the wrapped gift, and insure anything valuable in transit. For leather or a watch, add a silica pack and a note to store it in a breathable bag rather than plastic; a monsoon cupboard can undo an expensive gift.
+
+{{< india-tax >}}
 
 ## The registry advantage
 

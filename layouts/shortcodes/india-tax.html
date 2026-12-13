@@ -1,0 +1,12 @@
+{{- $asof := .Get "asof" | default "December 2026" -}}
+<div class="india-tax">
+  <p class="india-tax__head">India tax and duty at a glance <span>as of {{ $asof }}</span></p>
+  <ul>
+    <li><strong>GST in India:</strong> wristwatches 18%; precious-metal jewellery 3%; cut and polished diamonds 1.5%. Source: <a href="https://taxinformation.cbic.gov.in/" target="_blank" rel="noopener noreferrer">CBIC Notification 9/2025-Central Tax (Rate)</a>, effective 22 September 2025.</li>
+    <li><strong>Hand baggage:</strong> ₹75,000 general free allowance (₹25,000 for foreign tourists). Duty on the excess is 38.5% — 35% basic customs duty plus the 10% social welfare surcharge. Source: <a href="https://www.indiabudget.gov.in/doc/cen/cus1426.pdf" target="_blank" rel="noopener noreferrer">Baggage Rules, 2026</a> and Notification 26/2016-Customs.</li>
+    <li><strong>Swiss-origin watches:</strong> 15.71% preferential customs duty from January 2026 under TEPA, falling to zero by 2031, plus 18% GST. The lower rate needs proof of origin and CAROTAR compliance. Source: CBIC TEPA tariff notifications.</li>
+    <li><strong>Commercial cargo:</strong> the standard watch rate is 20% BCD + 10% social welfare surcharge + 18% IGST, roughly 43.96% before freight and handling. Other goods vary by HS code.</li>
+    <li><strong>Check before you pay:</strong> rates and classifications change. Use the <a href="https://www.icegate.gov.in/cdc" target="_blank" rel="noopener noreferrer">ICEGATE duty calculator</a> or a customs broker, and keep the bill of entry.</li>
+  </ul>
+  <p class="india-tax__more"><a href="{{ "/india/" | relURL }}">See the India hub for worked examples, dealer checks and monsoon care →</a></p>
+</div>

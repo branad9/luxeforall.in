@@ -1,9 +1,10 @@
 # {{ site.Title }}
 > {{ site.Params.description }}
 
-LuxeForAll is an independent editorial site about authentic luxury watches, bags, jewellery, style and gifting. It does not sell products, does not promote replicas or counterfeits, and marks affiliate links clearly. Contact: {{ "contact/" | absURL }}
+LuxeForAll is an independent editorial site about authentic luxury watches, bags, jewellery, style and gifting, with a dedicated India guide to rupee budgets, authorised dealers, GST, import duty, authenticity checks and monsoon care. It does not sell products, does not promote replicas or counterfeits, and marks affiliate links clearly. Contact: {{ "contact/" | absURL }}
 
 ## Start here
+- [India hub]({{ "india/" | absURL }}): Rupee budgets from ₹25,000 to the UHNI tier, Indian dealers and platforms, dated GST and import-duty guidance, authenticity checks and monsoon care.
 - [Start here]({{ "start-here/" | absURL }}): How to use this site, how we choose products and how affiliate links work.
 - [About]({{ "about/" | absURL }}): Who writes LuxeForAll and what the site stands for.
 - [Editorial policy]({{ "editorial-policy/" | absURL }}): Independence, sourcing, corrections and our no-replica policy.

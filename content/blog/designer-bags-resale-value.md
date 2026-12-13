@@ -2,7 +2,7 @@
 title: "Designer Bags That Hold Their Value — and the Ones That Usually Don’t"
 description: "A realistic guide to designer bag resale: the shapes, leathers and condition factors that support value, and the trends that usually fade."
 date: 2026-12-04
-lastmod: 2026-12-04
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["bags"]
 tags: ["designer bags", "resale value", "luxury bags", "pre-owned bags", "authentication"]
@@ -101,12 +101,27 @@ Asking prices are not sold prices. A listing can sit online for months at an opt
 
 {{< retailer "fashionphile" >}}, {{< retailer "rebag" >}} and {{< retailer "therealreal" >}} are established resale platforms. {{< retailer "vestiaire" >}} is a large peer-to-peer marketplace; it can be useful, but seller quality and return terms vary. Wherever you buy, read the authentication and returns policy before paying.
 
+## The India resale picture
+
+Indian resale is thinner and more negotiated than the global market, so the gap between asking and sold prices is wider. As of December 2026, a realistic map:
+
+- **₹50,000–₹1,50,000.** Contemporary and entry designer bags. Condition, colour and completeness do most of the work.
+- **₹1,50,000–₹4,00,000.** Classic leather styles from established houses. Full sets and neutral colours support value; exotic leather and rare colours sit higher.
+- **₹4,00,000 and above.** Limited editions and exotic skins. Provenance and authentication become the price, and the buyer pool is small.
+
+Tata CLiQ Luxury sells authorised new stock and runs a pre-owned ReLoved store for watches. Confidential Couture is the established Indian pre-owned bag platform: it authenticates in-house, offers a six-month refund if an item is proven inauthentic and a tiered buyback, but returns carry deductions and some items are final sale. Read the policy before you pay. For a new bag, the brand boutique is the cleanest route; India does not have a large authorised multi-brand discounter for luxury leather goods.
+
+GST on most leather bags is 18% and is included in the Indian retail price. If you buy abroad, the 38.5% baggage duty above the ₹75,000 allowance can erase the saving. A courier import gets no allowance at all.
+
+{{< india-tax >}}
+
 ## Storage and care
 
 - Keep the bag in its dust bag, stuffed lightly with acid-free tissue.
 - Avoid hanging a heavy bag by its strap for long periods.
 - Rotate bags rather than using one every day.
 - Keep away from direct sunlight, radiators and damp walls.
+- In the monsoon, use a breathable dust bag and a renewable silica pack; never seal leather in plastic.
 - Wipe hardware with a dry soft cloth after use; avoid abrasive polishes.
 - Do not use household leather cleaners or alcohol on delicate finishes.
 

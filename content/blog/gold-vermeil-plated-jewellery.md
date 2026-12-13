@@ -2,7 +2,7 @@
 title: "Gold, Vermeil or Plated? A Clear Guide to Jewellery Metals"
 description: "Solid gold, gold-filled, vermeil and plating are not interchangeable. A practical guide to karats, hallmarks, stones, care and building an everyday jewellery capsule."
 date: 2026-11-27
-lastmod: 2026-11-27
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["jewellery"]
 tags: ["fine jewellery", "gold vermeil", "solid gold", "jewellery care", "everyday jewellery"]
@@ -91,6 +91,20 @@ You do not need a jewellery box full of options. A useful capsule is small and r
 6. **One statement piece.** Earrings or a necklace for evenings, not every day.
 
 If you wear a piece daily, spend on solid gold or a thick vermeil layer. If you change jewellery often, plated pieces can be a sensible way to experiment without pretending they will last forever.
+
+## Buying jewellery in India
+
+Indian jewellery retail is regulated more tightly than the online accessories market, and that is useful. As of December 2026:
+
+- **₹5,000–₹25,000.** Vermeil, gold-plated silver and lightweight 14K or 18K pieces. Buy for wear, not resale; plating will wear.
+- **₹25,000–₹1,00,000.** Solid 18K or 22K everyday pieces, small diamond studs and a good chain. A BIS hallmark and HUID are non-negotiable.
+- **₹1,00,000 and above.** Fine jewellery, larger stones and bridal pieces. The certificate, making charges and buyback terms matter as much as the design.
+
+Tanishq and CaratLane are the scaled, hallmark-led routes; a trusted local jeweller can be better for repairs and bespoke work. GST on precious-metal jewellery is 3%, and on cut and polished diamonds 1.5%. That is lower than the GST on a watch, but making charges and stone premiums are where the value question sits. Ask for metal weight, purity, stone details and making charges separately on the invoice, and verify the HUID in the BIS CARE app.
+
+For vermeil and plated pieces, the Indian monsoon is the real test: sweat and humidity strip plating faster than occasional wear. Put jewellery on after perfume, take it off before bed and store it dry.
+
+{{< india-tax >}}
 
 ## Care that actually helps
 

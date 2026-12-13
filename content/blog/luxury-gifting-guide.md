@@ -2,7 +2,7 @@
 title: "Luxury Gifting Under ₹25,000: Thoughtful Ideas That Feel Considered"
 description: "Luxury gifts under ₹25,000 that do not rely on logos: fragrance, candles, small leather goods, vermeil jewellery, silk and useful everyday objects."
 date: 2026-11-03
-lastmod: 2026-11-03
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["gifting"]
 tags: ["luxury gifts", "gifting guide", "gifts under 25000", "fragrance", "jewellery gifts"]
@@ -62,6 +62,22 @@ At this level, you can choose something with more material value or a longer lif
 - **A silk robe or sleepwear set.** Check the fabric and the return policy.
 - **A watch strap or jewellery case.** For someone who already owns a watch or a small collection, a well-made strap or travel case is a thoughtful upgrade.
 - **A memorable experience.** A tasting, a workshop or a night away can be more personal than an object, and it does not need to be wrapped.
+
+## Gifting in India: invoice, duty and the receipt
+
+A gift is still a purchase, and the recipient may need the paperwork. As of December 2026:
+
+- **Under ₹25,000.** Fragrance, candles, small leather goods, vermeil and silk. GST is included in the shelf price; keep the gift receipt.
+- **₹25,000–₹1,00,000.** A solid-gold pendant, a good bag, or a watch strap and service voucher. For jewellery, insist on a BIS hallmark and HUID; for a watch, a GST invoice with the serial number.
+- **₹1,00,000 and above.** Fine jewellery, watches and designer bags. The return window and insurance matter as much as the presentation.
+
+If you are sending a gift from abroad, there is no ₹75,000 baggage allowance for a courier parcel: duty and IGST can apply, and the recipient may be asked to pay before delivery. A gift carried in hand baggage uses the traveller’s allowance. Either way, do not under-declare. The [India hub](/india/) explains the routes.
+
+{{< india-tax >}}
+
+For an Indian gift, Tanishq and CaratLane are the scaled, hallmark-led jewellery routes; Ethos, Helios and Tata CLiQ Luxury cover watches; brand boutiques are the cleanest route for a bag. Ask for the GST invoice in the recipient’s name where possible, and keep a copy for warranty claims.
+
+For leather or a watch, add a silica pack to the box and tell the recipient to store it in a breathable bag, not plastic. Monsoon humidity will find a neglected cupboard; a thoughtful gift should not arrive with a mould problem.
 
 ## Personalisation that adds meaning
 

@@ -2,7 +2,7 @@
 title: "Diamond Buying in India: Why the Certificate Matters More Than the Sparkle"
 description: "How to buy a diamond in India: the 4Cs, GIA and IGI certificates, natural vs lab-grown, making charges, buyback terms and fair comparison."
 date: 2026-12-12
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["jewellery"]
 tags: ["diamonds", "india", "fine jewellery", "gia", "lab-grown diamonds", "buying guide"]
@@ -93,6 +93,32 @@ The diamond is only part of the bill. A typical quote includes:
 - **Setting and design charges** for custom work.
 
 Ask for an itemised quote. “All-inclusive” is convenient, but it makes comparison impossible. A lower diamond price with a much higher making charge can be worse value than a slightly higher stone price with transparent labour.
+
+### What a diamond budget buys in India
+
+As of December 2026, the certificate and the setting matter as much as the carat. Treat these as a map, not a quote:
+
+| Budget | What it usually covers |
+| --- | --- |
+| ₹40,000–₹1,20,000 | A 0.3–0.5 ct solitaire, studs or a pendant in 18K gold. A GIA or IGI report is still non-negotiable. |
+| ₹1,20,000–₹4,00,000 | A 0.5–1 ct stone with better colour and clarity, or a pair of matched studs. Compare cut before carat. |
+| ₹4,00,000–₹15,00,000 | A 1–2 ct stone, a more elaborate setting or a signed piece. Buyback terms and insurance start to matter. |
+| ₹15,00,000 and above | 2 ct-plus stones, fancy shapes or colours, and estate or signed jewellery. Provenance and an independent valuation are part of the purchase. |
+
+A larger stone with a poor cut can look dull beside a smaller, well-cut one. Spend the budget on cut and certification before size.
+
+### What the Indian invoice should show
+
+- **Metal and purity:** weight in grams, the karat, and the BIS hallmark with a HUID. Verify the HUID in the BIS CARE app.
+- **The stone:** carat, colour, clarity, cut, measurements, fluorescence and the report number. Check the number on the lab’s site.
+- **Making charges:** a separate line, not folded into the diamond price.
+- **GST:** 3% on precious-metal jewellery and 1.5% on cut and polished diamonds, as of December 2026.
+
+Tanishq and CaratLane are the scaled, hallmark-led routes; a trusted local jeweller can be better for bespoke work and repairs. For the setting, a bezel or a low-set solitaire survives daily wear in India better than a high, exposed stone. Insure the piece and have the prongs checked once a year.
+
+{{< india-tax >}}
+
+In the monsoon, remove rings and pendants before the gym, swimming or a long commute. Sweat and perfume dull the stone and attack the setting; wipe the piece with a soft dry cloth and store it separately. If a prong catches on clothing, stop wearing the ring until a jeweller checks it.
 
 ## Buyback and exchange
 

@@ -2,7 +2,7 @@
 title: "A Men’s Office Wardrobe for Indian Weather: 10 Pieces That Work"
 description: "A men's office wardrobe built for Indian weather: breathable fabrics, fit, colours, shirting, trousers, shoes and layering for air-conditioned offices."
 date: 2026-12-12
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 author: "Arvind Sharma"
 categories: ["style"]
 tags: ["men's style", "office wardrobe", "india", "capsule wardrobe", "workwear", "summer"]
@@ -138,6 +138,20 @@ You do not need designer labels to dress well. Indicative ranges for good-qualit
 | Work bag | ₹3,000–₹10,000 | Material, hardware, compartments |
 
 Spend more on shoes, a blazer and trousers. Spend less on shirts you will wash often. Buy authentic products from authorised retailers; a counterfeit logo does not improve a wardrobe.
+
+## GST, invoices and the Indian monsoon
+
+As of December 2026, most apparel above ₹2,500 carries 18% GST; lower-priced apparel is 5% under the rate changes effective 22 September 2025. The HSN code on the invoice is the authority, and a legitimate seller issues a GST invoice with the legal name and GSTIN. For new clothing, brand boutiques and authorised stockists are the clean route; Tata CLiQ Luxury covers authenticated designer stock. If you import, the baggage allowance and duty apply, and the saving can disappear at the airport.
+
+The monsoon routine matters more than the fabric label:
+
+- Rotate shoes and use cedar trees; wet leather needs a day to dry away from direct heat.
+- Keep a spare pair of socks and quick-dry trousers at the office during June–September.
+- Let shirts and jackets air out before they go back in the cupboard.
+- Store wool with a silica pack or cedar; humidity brings moths and mould.
+- Avoid suede and untreated leather in heavy rain, and never dry shoes on a radiator.
+
+{{< india-tax >}}
 
 {{< note >}}
 **Related:** [The quiet luxury capsule](/blog/quiet-luxury-capsule-wardrobe/) applies the same “fewer, better” logic to a wider wardrobe. For gifting, see [Luxury gifting under ₹25,000](/blog/luxury-gifting-guide/).

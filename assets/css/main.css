@@ -1601,6 +1601,108 @@ html[data-theme="dark"] .theme-toggle__moon {
   color: var(--ink-2);
 }
 
+/* --- India hub and guide blocks ------------------------------------------ */
+
+.india-band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 30px 32px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-2);
+}
+
+.india-band h2 {
+  margin: 6px 0 8px;
+}
+
+.india-band p:last-child {
+  margin-bottom: 0;
+  color: var(--ink-2);
+}
+
+.india-band .btn {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 720px) {
+  .india-band {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+}
+
+.india-tax {
+  margin: 28px 0;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brass);
+  border-radius: var(--radius);
+  background: var(--paper-2);
+}
+
+.india-tax__head {
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.india-tax__head span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.india-tax ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.india-tax li + li {
+  margin-top: 8px;
+}
+
+.india-tax__more {
+  margin: 12px 0 0;
+  font-size: 0.9rem;
+}
+
+.india-directory {
+  margin: 28px 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.india-directory table {
+  display: table;
+  min-width: 760px;
+  font-size: 0.84rem;
+}
+
+.india-directory caption {
+  caption-side: top;
+  padding-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.india-directory__note {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.india-directory__foot {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .prose code {
   padding: 2px 5px;
   border: 1px solid var(--line);
