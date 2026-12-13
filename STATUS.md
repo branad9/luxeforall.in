@@ -2,8 +2,8 @@
 
 Last updated: **2026-12-13**
 Branch: `main`
-Deployment: **live** at <https://luxeforall.in/> from commit `2c9f7aa`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
-Workflow run: [49048250604](https://github.com/branad9/luxeforall.in/actions/runs/49048250604) — success.
+Deployment: **live** at <https://luxeforall.in/> from commit `b34b07a`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
+Workflow run: [49050515410](https://github.com/branad9/luxeforall.in/actions/runs/49050515410) — success.
 
 ---
 
@@ -126,6 +126,8 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 | Category filters (local) | Pass — watches 3 cards; bags, gifting, guides, jewellery and style 2 cards each; correct pill active |
 | New posts in `sitemap.xml` | Pass — all six URLs present |
 | Live category filter (`https://luxeforall.in/categories/watches/`) | Pass — two watch guides listed; fix is deployed |
+| Live blog batch (`https://luxeforall.in/blog/watch-servicing-india/`, `/categories/bags/`) | Pass — new guides render with covers, FAQs and schema; category pages list them |
+| Deployment of `b34b07a` | Pass — workflow run 49050515410 completed successfully |
 
 ### 2026-12-11
 
@@ -159,16 +161,17 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 3. **Optional analytics.** Add a GTM or Meta Pixel ID in `hugo.toml` only after a privacy review, then update the cookie table if other tools are added.
 4. **Optional social profiles.** `[params.social]` is intentionally empty; add only accounts you control.
 5. **Full response headers.** GitHub Pages ignores `static/_headers`, so the live response has no HSTS, `X-Frame-Options`, `frame-ancestors` or `Permissions-Policy` header. The CSP is delivered by `<meta>`. For the missing headers, put Cloudflare (or a similar proxy) in front of Pages.
-6. **Publish the blog batch.** The six new guides, seven covers and the shortened India description are committed and pushed after a final review. Until then the live journal still shows the seven-post set.
+6. **Blog batch is published.** The six new guides, seven covers and the shortened India description are live in `b34b07a`.
 7. **Optional:** add real affiliate relationships to `data/retailers.yaml` once approved, then mark only the affected posts `affiliate: true`. No retailer is currently configured as affiliate.
 
 ## Repository state
 
-- `main` is at `2c9f7aa` ("Remove framework credits and generator metadata"), pushed to `origin/main` and deployed successfully.
+- `main` is at `b34b07a` ("Add six India-focused luxury guides"), pushed to `origin/main` and deployed successfully.
 - GitHub Pages source is **GitHub Actions**.
 - The category-filter fix (`80c5d99`) is committed and live; `/categories/watches/` now lists both watch guides.
 - The attribution cleanup (`2c9f7aa`) is committed and live: footer credit, generator meta, RSS generator and security-page references are removed.
-- The blog expansion is **uncommitted**: six new posts in `content/blog/`, seven new covers in `static/images/blog/`, one cover-shortening edit and this status update.
+- The blog expansion (`b34b07a`) is committed and live: six new posts, seven new covers, the India cover/description fix and this status update.
+- Working tree is clean apart from this status edit.
 - Generated `public/`, `resources/` and `.hugo_build.lock` are ignored.
 - No secrets, API keys or service-account files are present.
 - The final production build in `public/` uses `https://luxeforall.in/`, not a localhost base URL. Rebuild with the explicit `--baseURL` command after running `hugo server`, because the dev server injects localhost canonicals.
