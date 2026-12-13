@@ -2,8 +2,8 @@
 
 Last updated: **2026-12-13**
 Branch: `main`
-Deployment: **live** at <https://luxeforall.in/> from commit `c0bbbfb`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
-Workflow run: [49050515410](https://github.com/branad9/luxeforall.in/actions/runs/49050515410) — success.
+Deployment: **live** at <https://luxeforall.in/> from commit `8aabbb8`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
+Workflow run: [49055466815](https://github.com/branad9/luxeforall.in/actions/runs/49055466815) — success.
 
 ---
 
@@ -68,9 +68,9 @@ Six new long-form guides were added on 2026-12-13, one per category, each with s
 - New internal links connect the batch to the existing guides; all resolve.
 - The India watch guide description was shortened to fit the meta-description range.
 
-### India scope (local, uncommitted)
+### India scope (live)
 
-The whole site now speaks to Indian buyers, not just the six India-first guides. This work is built and verified locally but **not committed or pushed**, pending authorisation.
+The whole site now speaks to Indian buyers, not just the six India-first guides. This work is committed as `8aabbb8`, built, verified locally and deployed.
 
 - **`/india/` hub.** A pillar page with rupee budget bands from ₹25,000 to the UHNI tier, an authorised-dealer and resale-platform directory, GST and import-duty explainers, worked duty examples, authenticity and invoice/warranty guidance, service-centre advice, monsoon care, a private-client section and official-source links.
 - **`data/india.yaml`.** A single source for eight dealers and platforms — Ethos, Tata CLiQ Luxury, Helios, Zimson, Jay’s Watch Store, Confidential Couture, CaratLane and Tanishq — with authentication, return terms, policy URLs and a “checked December 2026” date.
@@ -136,6 +136,8 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 | Sitemap and LLM summary | Pass — `/india/` is in `sitemap.xml`, `llms.txt` links the hub, and the search index includes it |
 | Lighthouse on `/india/` | Pass — Accessibility 100, Best Practices 100, SEO 100; 0 failures |
 | Mobile layout at 375 px | Pass — no horizontal page overflow; the dealer table scrolls inside its own container; the home India band stacks |
+| Live `/india/` and sitemap | Pass — HTTP 200 at <https://luxeforall.in/india/>; `/india/` present in `sitemap.xml` |
+| Deployment of `8aabbb8` | Pass — workflow run 49055466815 completed successfully |
 | Attribution scan of `public/` (`Hugo`, `GitHub`, `generator`, `Powered by`) | Pass — 0 matches in HTML, XML, TXT and JSON apart from the privacy-policy hosting disclosure |
 | Live attribution check (`https://luxeforall.in/`) | Pass — no `<meta name="generator">`; footer reads “No trackers load before consent.” |
 | `<meta name="generator">` on every HTML page | Pass — absent; `disableHugoGeneratorInject = true` |
@@ -184,17 +186,17 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 3. **Optional analytics.** Add a GTM or Meta Pixel ID in `hugo.toml` only after a privacy review, then update the cookie table if other tools are added.
 4. **Optional social profiles.** `[params.social]` is intentionally empty; add only accounts you control.
 5. **Full response headers.** GitHub Pages ignores `static/_headers`, so the live response has no HSTS, `X-Frame-Options`, `frame-ancestors` or `Permissions-Policy` header. The CSP is delivered by `<meta>`. For the missing headers, put Cloudflare (or a similar proxy) in front of Pages.
-6. **India scope is local only.** The `/india/` hub, dealer data, shortcodes, guide additions, navigation, cover and status edit are built and verified in the working tree. They are deliberately **not committed or pushed** until the owner authorises publication.
+6. **India scope is live.** The `/india/` hub, dealer data, shortcodes, guide additions, navigation and cover are committed as `8aabbb8` and deployed. Re-check dealer policies, GST and duty rates before each quarterly update.
 7. **Optional:** add real affiliate relationships to `data/retailers.yaml` once approved, then mark only the affected posts `affiliate: true`. No retailer is currently configured as affiliate.
 
 ## Repository state
 
-- `main` is at `c0bbbfb` ("Update status after blog publication"), pushed to `origin/main`; the live site reflects `b34b07a` plus that status-only follow-up.
+- `main` is at `8aabbb8` ("Add India hub with rupee budgets, dealer policies and duty guidance"), pushed to `origin/main`; the live site reflects that commit.
 - GitHub Pages source is **GitHub Actions**.
 - The category-filter fix (`80c5d99`) is committed and live; `/categories/watches/` now lists both watch guides.
 - The attribution cleanup (`2c9f7aa`) is committed and live: footer credit, generator meta, RSS generator and security-page references are removed.
 - The blog expansion (`b34b07a`) is committed and live: six new posts, seven new covers, the India cover/description fix and the status update.
-- The India scope is present in the working tree but **uncommitted**: `content/india.md`, `data/india.yaml`, two shortcodes, thirteen edited guides, CSS, navigation, home, LLM summary and the new cover.
+- The India scope (`8aabbb8`) is committed and live: `content/india.md`, `data/india.yaml`, two shortcodes, thirteen edited guides, CSS, navigation, home, LLM summary and the new cover.
 - Generated `public/`, `resources/` and `.hugo_build.lock` are ignored.
 - No secrets, API keys or service-account files are present.
 - The final production build in `public/` uses `https://luxeforall.in/`, not a localhost base URL. Rebuild with the explicit `--baseURL` command after running `hugo server`, because the dev server injects localhost canonicals.
