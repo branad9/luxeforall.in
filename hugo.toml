@@ -1,5 +1,5 @@
 # ---------------------------------------------------------------------------
-# LuxeForAll — Hugo configuration
+# LuxeForAll — site configuration
 # Everything a non-developer needs to change lives near the top of this file.
 # See README.md for a guided tour of the settings.
 # ---------------------------------------------------------------------------
@@ -10,6 +10,7 @@ defaultContentLanguage = "en"
 title = "LuxeForAll"
 enableRobotsTXT = true
 enableGitInfo = false
+disableHugoGeneratorInject = true
 timeZone = "Asia/Kolkata"
 summaryLength = 32
 
