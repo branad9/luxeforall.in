@@ -1,12 +1,12 @@
 ---
 title: "Your First Luxury Watch in India: A Budget Guide from ₹25,000 to ₹2,00,000"
-description: "A practical India-focused guide to buying a first quality watch: what each budget band realistically buys, authorised dealers, GST invoices, warranty, servicing and mistakes to avoid."
+description: "A practical India-focused guide to buying a first quality watch: what each budget band buys, authorised dealers, GST invoices, warranty and servicing."
 date: 2026-12-11
 lastmod: 2026-12-11
 author: "Arvind Sharma"
 categories: ["watches"]
 tags: ["first watch", "india", "watch budget", "authorised dealer", "warranty", "buying guide"]
-cover: "/images/blog/first-luxury-watch-guide.jpg"
+cover: "/images/blog/first-luxury-watch-in-india.jpg"
 cover_alt: "Editorial illustration for a guide to buying a first quality watch in India"
 affiliate: false
 faqs:

@@ -2,8 +2,8 @@
 
 Last updated: **2026-12-13**
 Branch: `main`
-Deployment: **live** at <https://luxeforall.in/> from commit `fe8aea5`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
-Workflow run: [48762735404](https://github.com/branad9/luxeforall.in/actions/runs/48762735404) — success.
+Deployment: **live** at <https://luxeforall.in/> from commit `2c9f7aa`, via GitHub Pages and the **Deploy to GitHub Pages** workflow.
+Workflow run: [49048250604](https://github.com/branad9/luxeforall.in/actions/runs/49048250604) — success.
 
 ---
 
@@ -15,7 +15,7 @@ The Hugo site is complete, committed, pushed and live on the custom domain. GitH
 - Remote: `https://github.com/branad9/luxeforall.in.git`
 - Production domain: `https://luxeforall.in`
 - Contact: existing Google Form, posted directly from `/contact/`
-- Content: seven long-form guides, six category pages, Start Here, About, FAQ, Contact, Tour, Search and all legal/security pages
+- Content: thirteen long-form guides, six category pages, Start Here, About, FAQ, Contact, Tour, Search and all legal/security pages
 - Stack: Hugo Extended **0.172.0**, custom theme, no database, no server, no admin panel
 - Attribution: no visible generator, framework or host credit in the rendered site; the only host reference is the privacy-policy processor disclosure
 
@@ -32,9 +32,9 @@ The Hugo site is complete, committed, pushed and live on the custom domain. GitH
 
 ### Content and SEO
 
-- Seven guides: first watch (global), first watch in India on a budget, bag resale, gold/vermeil/plated, quiet-luxury capsule, buying authentic luxury online, luxury gifting.
+- Thirteen guides: first watch (global), first watch in India on a budget, watch servicing costs, bag resale, fake-bag authentication, gold/vermeil/plated, diamond buying, quiet-luxury capsule, men’s office wardrobe, buying authentic luxury online, pre-owned luxury, and luxury gifting (general and weddings).
 - Every guide has FAQs (visible accordion + FAQPage JSON-LD), cover image, disclosure block, related posts and breadcrumbs.
-- The blog list and category pages paginate at **6 posts per page** (`[pagination]` in `hugo.toml`). Because there are now seven posts, the blog list renders page 2 with its own canonical, `og:url`, “Page 2” title and WebPage schema URL.
+- The blog list and category pages paginate at **6 posts per page** (`[pagination]` in `hugo.toml`). With thirteen posts, the blog list renders three pages; each pager page has its own canonical, `og:url`, “Page N” title and WebPage schema URL.
 - Category term pages use `layouts/categories/term.html`, so each `/categories/<name>/` URL lists its own posts rather than the category directory. This fix is committed (`80c5d99`) and live.
 - `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/index.json`, `/index.xml` and `/404.html` are generated.
 - Canonical URLs, Open Graph, Twitter cards, article metadata, RSS, manifest and icons.
@@ -49,6 +49,24 @@ The Hugo site is complete, committed, pushed and live on the custom domain. GitH
 - Removed framework, host and deployment-tool references from `static/humans.txt` and genericised the security page to “static host”, “global CDN” and “automated pipeline”.
 - The privacy policy still names GitHub Pages as the hosting processor; this is a transparency disclosure, not a credit, and is kept deliberately.
 - `hugo.toml`, the workflows, `README.md` and `SECURITY.md` remain developer-facing and are not published by the site.
+
+### Blog expansion
+
+Six new long-form guides were added on 2026-12-13, one per category, each with six FAQs, a cover, disclosure block, related links and full schema:
+
+| Category | Guide |
+| --- | --- |
+| Watches | Watch Servicing in India: What It Really Costs and When It Is Due |
+| Bags | How to Spot a Fake Designer Bag: 12 Checks That Actually Matter |
+| Jewellery | Diamond Buying in India: Why the Certificate Matters More Than the Sparkle |
+| Style | A Men’s Office Wardrobe for Indian Weather: 10 Pieces That Work |
+| Gifting | Luxury Wedding Gifting in India: A Budget Guide That Avoids Waste |
+| Guides | Pre-Owned Luxury in India: Buy the History, Not Just the Item |
+
+- Every new guide is India-focused, avoids replica promotion and uses indicative price bands rather than invented quotes.
+- Seven covers were generated locally in the existing house style with Pillow: six for the new guides and one to replace the duplicate cover on the India watch guide.
+- New internal links connect the batch to the existing guides; all resolve.
+- The India watch guide description was shortened to fit the meta-description range.
 
 ### Privacy, security and consent
 
@@ -94,13 +112,19 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 
 | Check | Result |
 | --- | --- |
-| Production build (`hugo --minify --gc --panicOnWarning --environment production --baseURL https://luxeforall.in/`) | Pass — 41 pages, 19 static files, 7 redirect aliases |
+| Production build (`hugo --minify --gc --panicOnWarning --environment production --baseURL https://luxeforall.in/`) | Pass — 47 pages, 26 static files, 7 redirect aliases |
 | Attribution scan of `public/` (`Hugo`, `GitHub`, `generator`, `Powered by`) | Pass — 0 matches in HTML, XML, TXT and JSON apart from the privacy-policy hosting disclosure |
+| Live attribution check (`https://luxeforall.in/`) | Pass — no `<meta name="generator">`; footer reads “No trackers load before consent.” |
 | `<meta name="generator">` on every HTML page | Pass — absent; `disableHugoGeneratorInject = true` |
-| RSS feeds (`/index.xml`, `/blog/index.xml`, each `/categories/*/index.xml`) | Pass — valid XML, correct `en-IN` language, 19 / 7 / 1–2 items, no `<generator>` |
-| `?` corruption of the rupee sign in the India watch guide | Pass — ₹ present in source and rendered feed; console display was the only issue |
-| Blog pagination | Pass — `/blog/page/2/` generated; 7 posts at 6 per page |
-| Category filters (local) | Pass — `/categories/watches/` lists both watch guides; the other five list their single matching guide |
+| RSS feeds (`/index.xml`, `/blog/index.xml`, each `/categories/*/index.xml`) | Pass — valid XML, correct `en-IN` language, 25 / 13 / 2–3 items, no `<generator>` |
+| Internal link crawl across all generated HTML | Pass — 0 broken links; `/page/1/` aliases excluded as generated redirects |
+| JSON-LD parse | Pass — 0 parse errors; FAQPage + BlogPosting on all six new guides |
+| Unique titles, one H1, description and canonical on every content page | Pass — 0 duplicates; alias redirects excluded |
+| New guide covers | Pass — all seven 1200×630 JPEGs present in `public/images/blog/` and referenced correctly |
+| UTF-8 content | Pass — no replacement characters; rupee sign and curly quotes render correctly |
+| Blog pagination | Pass — `/blog/`, `/blog/page/2/`, `/blog/page/3/` generated with 6 / 6 / 1 cards |
+| Category filters (local) | Pass — watches 3 cards; bags, gifting, guides, jewellery and style 2 cards each; correct pill active |
+| New posts in `sitemap.xml` | Pass — all six URLs present |
 | Live category filter (`https://luxeforall.in/categories/watches/`) | Pass — two watch guides listed; fix is deployed |
 
 ### 2026-12-11
@@ -131,18 +155,20 @@ The consent option text is stored in `hugo.toml` as `contact_consent`. If the fo
 ## Not done yet
 
 1. **Verify the contact form with one real message.** Open <https://luxeforall.in/contact/>, send a short test, and confirm it arrives in the Google Form responses. The field IDs were mapped from the live form, but only a real submission proves the consent checkbox is accepted.
-2. **Search engines.** Submit `https://luxeforall.in/sitemap.xml` in Google Search Console and Bing Webmaster Tools, then request indexing for the home page and the seven guides.
+2. **Search engines.** Submit `https://luxeforall.in/sitemap.xml` in Google Search Console and Bing Webmaster Tools, then request indexing for the home page and the thirteen guides.
 3. **Optional analytics.** Add a GTM or Meta Pixel ID in `hugo.toml` only after a privacy review, then update the cookie table if other tools are added.
 4. **Optional social profiles.** `[params.social]` is intentionally empty; add only accounts you control.
 5. **Full response headers.** GitHub Pages ignores `static/_headers`, so the live response has no HSTS, `X-Frame-Options`, `frame-ancestors` or `Permissions-Policy` header. The CSP is delivered by `<meta>`. For the missing headers, put Cloudflare (or a similar proxy) in front of Pages.
-6. **Publish the attribution cleanup.** The footer, generator, RSS and security-page changes plus this status file are committed and pushed only when you confirm. Until then the live site still shows “Built with Hugo”.
+6. **Publish the blog batch.** The six new guides, seven covers and the shortened India description are committed and pushed after a final review. Until then the live journal still shows the seven-post set.
+7. **Optional:** add real affiliate relationships to `data/retailers.yaml` once approved, then mark only the affected posts `affiliate: true`. No retailer is currently configured as affiliate.
 
 ## Repository state
 
-- `main` is at `fe8aea5` ("Update first-luxury-watch-in-india-budget-guide.md"), pushed to `origin/main` and deployed successfully.
+- `main` is at `2c9f7aa` ("Remove framework credits and generator metadata"), pushed to `origin/main` and deployed successfully.
 - GitHub Pages source is **GitHub Actions**.
 - The category-filter fix (`80c5d99`) is committed and live; `/categories/watches/` now lists both watch guides.
-- The attribution cleanup is **uncommitted**: modified `content/security.md`, `hugo.toml`, `layouts/partials/footer.html`, `layouts/partials/head.html`, `static/humans.txt`; new `layouts/_default/rss.xml`; new `STATUS.md`.
+- The attribution cleanup (`2c9f7aa`) is committed and live: footer credit, generator meta, RSS generator and security-page references are removed.
+- The blog expansion is **uncommitted**: six new posts in `content/blog/`, seven new covers in `static/images/blog/`, one cover-shortening edit and this status update.
 - Generated `public/`, `resources/` and `.hugo_build.lock` are ignored.
 - No secrets, API keys or service-account files are present.
 - The final production build in `public/` uses `https://luxeforall.in/`, not a localhost base URL. Rebuild with the explicit `--baseURL` command after running `hugo server`, because the dev server injects localhost canonicals.
