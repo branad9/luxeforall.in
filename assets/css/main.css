@@ -1949,9 +1949,38 @@ html[data-theme="dark"] .theme-toggle__moon {
 }
 
 .related {
-  margin-top: clamp(56px, 7vw, 88px);
-  padding-top: clamp(40px, 5vw, 60px);
+  margin-top: clamp(44px, 5vw, 64px);
+  padding-top: clamp(32px, 4vw, 44px);
   border-top: 1px solid var(--line);
+  max-width: 1080px;
+}
+.related .section-head h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+.related .post-grid--three {
+  gap: 22px;
+}
+.related .post-card__media {
+  aspect-ratio: 1.75;
+}
+.related .post-card__body {
+  padding: 20px;
+}
+.related .post-card__title {
+  font-size: 1.28rem;
+  margin-bottom: 8px;
+}
+.related .post-card__desc {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.related .post-card__meta {
+  margin-bottom: 10px;
 }
 
 /* --- FAQ ---------------------------------------------------------------- */
