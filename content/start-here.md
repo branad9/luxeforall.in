@@ -35,9 +35,13 @@ The India sections inside each guide carry the category-specific detail. The hub
 
 ## What we will never do
 
+<div class="checklist-block">
+
 - Recommend or link to replica or counterfeit goods.
 - Accept payment for a positive review or a ranking.
 - Hide an affiliate relationship.
 - Pretend a trend is an investment.
+
+</div>
 
 Ready? Browse the [journal](/blog/), take the [site tour](/tour/), or [ask a question](/contact/).
