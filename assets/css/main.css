@@ -1536,15 +1536,92 @@ html[data-theme="dark"] .theme-toggle__moon {
 
 .prose ul,
 .prose ol {
-  padding-left: 1.25em;
+  margin: 0 0 1.4rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.prose ul > li,
+.prose ol > li {
+  position: relative;
+  padding-left: 1.45rem;
+}
+
+.prose ul > li::before {
+  content: "?";
+  position: absolute;
+  left: 0;
+  top: 0.12em;
+  color: var(--brass);
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+.prose ol {
+  counter-reset: prose-ol;
+}
+.prose ol > li {
+  counter-increment: prose-ol;
+  padding-left: 2rem;
+}
+.prose ol > li::before {
+  content: counter(prose-ol, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--brass-ink);
 }
 
 .prose li + li {
-  margin-top: 0.45em;
+  margin-top: 0.55em;
 }
 
 .prose li::marker {
+  content: none;
+}
+
+/* Checklist blocks inside prose (luxury check rows, no HTML checkboxes) */
+.prose .checklist-block,
+.prose .checklist {
+  margin: 1.6em 0;
+  padding: 0 1.2rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brass);
+  background: linear-gradient(180deg, var(--paper-2), transparent);
+}
+.prose .checklist-block ul,
+.prose .checklist-block ol,
+.prose .checklist ul,
+.prose .checklist ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.prose .checklist-block li,
+.prose .checklist li {
+  position: relative;
+  margin: 0;
+  padding: 0.8rem 0 0.8rem 1.8rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-2);
+}
+.prose .checklist-block li:last-child,
+.prose .checklist li:last-child {
+  border-bottom: 0;
+}
+.prose .checklist-block li::before,
+.prose .checklist li::before {
+  content: "?";
+  position: absolute;
+  left: 0;
+  top: 0.82rem;
   color: var(--brass);
+  font-size: 0.72rem;
+  line-height: 1.6;
 }
 
 .prose blockquote {
