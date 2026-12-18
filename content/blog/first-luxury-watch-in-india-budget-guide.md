@@ -113,6 +113,7 @@ A watch that does not fit your wrist will stay in the box. Measure your wrist, a
 
 ## A simple buying checklist
 
+<div class="checklist-block">
 - I know how I will wear the watch and whether I want quartz or automatic
 - I have a budget that includes servicing
 - I am buying from an authorised dealer or a seller I can verify
@@ -120,6 +121,7 @@ A watch that does not fit your wrist will stay in the box. Measure your wrist, a
 - I know where the watch will be serviced in India
 - I have checked the size and fit
 - I have read the return policy in writing
+</div>
 
 ## The short version
 
