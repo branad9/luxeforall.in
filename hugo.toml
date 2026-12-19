@@ -43,7 +43,7 @@ summaryLength = 32
 
 [markup]
   [markup.goldmark.renderer]
-    unsafe = false
+    unsafe = true
   [markup.goldmark.extensions]
     definitionList = true
     footnote = true
