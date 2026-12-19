@@ -114,13 +114,15 @@ A watch that does not fit your wrist will stay in the box. Measure your wrist, a
 ## A simple buying checklist
 
 <div class="checklist-block">
-- I know how I will wear the watch and whether I want quartz or automatic
-- I have a budget that includes servicing
-- I am buying from an authorised dealer or a seller I can verify
-- I will receive a GST tax invoice and a filled warranty card
-- I know where the watch will be serviced in India
-- I have checked the size and fit
-- I have read the return policy in writing
+<ul>
+<li>I know how I will wear the watch and whether I want quartz or automatic</li>
+<li>I have a budget that includes servicing</li>
+<li>I am buying from an authorised dealer or a seller I can verify</li>
+<li>I will receive a GST tax invoice and a filled warranty card</li>
+<li>I know where the watch will be serviced in India</li>
+<li>I have checked the size and fit</li>
+<li>I have read the return policy in writing</li>
+</ul>
 </div>
 
 ## The short version
