@@ -13,6 +13,7 @@ enableGitInfo = false
 disableHugoGeneratorInject = true
 timeZone = "Asia/Kolkata"
 summaryLength = 32
+buildFuture = false
 
 # Newest first, six posts per page.
 [pagination]
